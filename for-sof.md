@@ -68,7 +68,7 @@ I love you. I love you. I.. I’m sorry.
 ```
 [Note: if someone could contribute a full transcription that would be great.]
 
-In this audio log Selene says goodbye to [SOF](./sof) after just giving birth to her less 
+In this audio log Selene says goodbye to [SOF](characters/sof.md) after just giving birth to her less 
 than 20 minutes ago. A baby is softly crying/making noises in the background and water is running. 
 She tells SOF that she has to leave and that M8 has saved Selene's life a few times. 
 M8 might even have saved SOF's life one or multiple times by the time she hears this recording. 
