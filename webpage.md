@@ -20,8 +20,28 @@ The QR code for the website was found at the end of the [spectrogram](./spectrog
 
 ![img.png](Resources/spectrograms/spectrogram_qr.png)
 
-## Read more
+## Website contents
 
 The web page leads us to what looks like a personal computer. Here we can find some music, 
 some avatars corresponding to different characters and more. We have a folder on our computer [FOR SOF](./for-sof.md), 
 which will be the next step to unlocking the mysteries of Youtopia.
+
+The page also provides a button to manage your Wi-fi, which will likely be needed to access the browser. 
+The kodek messaging app also states that it needs a connection to the internet.
+
+![img_1.png](Resources/webpage/wifi_screen.png)
+
+Wi-fi options menu
+
+![Website button with M8.png](webpage-button-m8.png)
+
+Website button with M8 on it shows us some system information.
+
+![System specs?.png](system_specs.png)
+
+The last button in the row shows us what looks like system specifications, including the 
+serial number we used to access the webpage.
+
+## Read More
+
+- [Web browser](./webbrowser.md)
