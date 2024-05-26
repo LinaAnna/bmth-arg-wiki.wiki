@@ -2,7 +2,7 @@
 
 Some of these articles don't exist yet, sadly!
 
-- [Wiki Front Page](./Home.md)
+- [Wiki Front Page](./Home)
 - [The webpage](./webpage)
 - [SOF](./sof)
   - [FOR SOF](./for-sof)
