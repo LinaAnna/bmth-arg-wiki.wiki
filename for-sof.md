@@ -59,9 +59,9 @@ And I want…
 Fuck. That’s my cue. 
 
 Remember Sof, 
-[Sof whispers what I think is Sof’s name a few more times]. 
+[Selene whispers what I think is Sof’s name a few more times]. 
 You're not alone. Even though I’m far away, I'm always with you.
-Believe in yourself and you will find the way. 
+Believe in yourself and you will find the way.
 I love you. I love you. I.. I’m sorry.
 
 [alarm still blaring, beep before recording ends]
