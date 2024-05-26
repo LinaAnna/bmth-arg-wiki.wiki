@@ -1,0 +1,168 @@
+# FOR SOF
+
+`FOR SOF` is a folder in the ARG that can be accessed on the computer.
+
+![img.png](Resources/for-sof/img.png)
+![img_11.png](Resources/for-sof/img_11.png)
+
+It contains documents on the [four insights](./insights.md) and many more.
+
+## msgforsoff.aiff
+
+![img_3.png](Resources/for-sof/img_3.png)
+
+## THEINSIGHTS.DOC, INSIGHT1-4 docs
+
+[See the page on the insights](Resources/insights)
+
+## CAPSLOCK.doc
+
+[See the page on the capslock doc](./capslock_doc.md)
+
+## StrassmanCONFIDENTIALPRT007.CODEC
+
+A document in the folder. It seems to be connected to an insight and a password can be entered.
+
+![img_1.png](Resources/for-sof/img_1.png)
+
+The same prompt with the same amount of spaces can be seen for the other password protected documents. 
+This excludes the insights documents, which have their own unique screen.
+
+## YOUTOPIA_selenes_map.vis
+
+Password protected.
+
+## Selene_Journey_Log_01.memo
+
+Password protected.
+
+## Posthuman_Prototype_Alpha.mp3
+
+Password protected.
+
+## Kingsl@yer_EncrypMsg.codek
+
+Password protected.
+
+## YOUTOPIA_Archangels_Secrets.docx
+
+Password protected.
+
+## Ancient_Pyramids_Connection.avi
+
+Password protected.
+
+## M8_Core_Diagnostics.doc
+
+Password protected.
+
+## Strassman.NexGen_Confidential_Memo.doc
+
+Password protected.
+
+## NOX_Pan_Flute_Audio.mp3
+
+Password protected.
+
+## .KNGSLYR_Theories_Collection.pdf
+
+Password protected.
+
+## YOUTOPIA_Artificact_Locations.vis
+
+Password protected.
+
+## Book_of_Lies.
+
+No extension. Password protected.
+
+## PostHuman_evo
+
+No extension. Password protected.
+
+## Dreamscape_Do
+
+Password protected.
+
+## M8_wiFiPAss.doc
+
+Password protected.
+
+## NexGen_Research_Notes.doc
+
+Password protected.
+
+## Eve_Birthright_Explained.mp4
+
+Password protected.
+
+## PH_Experiments_01.doc
+
+Password protected.
+
+## Eve_Hstry.doc
+
+Password protected.
+
+## YOUTOPIA_Portal_Discovery.mp4
+
+Password protected.
+
+## NexGen_Future_Plan.doc
+
+Password protected.
+
+## Eve_Prophecy_.doc
+
+First item when you click the page down button. Password protected.
+
+## Dreams_01.m
+
+Password protected.
+
+## NexGen_HighPriority_Memo.doc
+
+Password protected.
+
+## XG_NG-01_UT_EntrA.ncpt
+
+Password protected.
+
+## Sentience_Development.doc
+
+Password protected.
+
+## DkEco_v2.0.corrupt
+
+Password protected (despite name indicating file is corrupt).
+
+## Selene_Vision_Log_04.mp3
+
+Password protected.
+
+## PostHuman_Archive_02.vid
+
+Password protected.
+
+## YOUTOPIA_Unlock_Code_for_Empowerment.ncpt
+
+Password protected.
+
+## Dreamseeker_Astral_Projection_Simulator.xc
+
+Password protected.
+
+## NGX_Pyramid_of_Eternal_Knowledge_Encryption.ncpt
+
+Password protected.
+
+## YOUTOPIA_Initiation.doc
+
+Password protected.
+
+## Corrupt files
+
+There are 18 corrupted files currently. They are all labeled `[CORRUPTED]` If you click on any of these, M8 will tell you 
+"Hey, I'm working on these. Come back later." (26/05/2024).
+
+Repeated prompts will cause M8 to sometimes say "Dude, don't you know what corrupted means? Give me some time!".

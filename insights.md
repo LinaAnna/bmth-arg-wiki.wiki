@@ -1,0 +1,33 @@
+# The Four Insights
+
+The first hint about the four insights was found in a spectogram of the song YOUtopia.
+
+![img_1.png](Resources/empathy/img_1.png)
+A screenshot of Sonic Visualizer, a program that can be used to analyze audio spectograms. 
+The program Audacity is an easily available alternative to achieve the same results.
+
+![img_2.png](Resources/empathy/img_2.png)
+Around 3:48 in the song, the message is hidden.
+
+## Insight Spectograms
+
+The following songs also contain hidden images related to the insights:
+- Top 10 Statues That Cried Blood (Connection)
+- n/A (Empathy)
+- puss-e (Purpose)
+- DIg It (Vision)
+
+Please explore their articles for more details.
+
+## Introduction to the Insights
+
+The following four insights are the ones referred to throughout the ARG. 
+They are assigned numbers according to the folder structure for `FOR SOF`. 
+They make the most sense if read in the original order.
+
+1. [Connection](./insight1-connection.md)
+2. [Empathy](./insight2-empathy.md)
+3. [Purpose](./insight3-purpose.md)
+4. [Vision](./insight4-vision.md)
+
+The fourth document ends with the conclusion that we need to apply the insights.
