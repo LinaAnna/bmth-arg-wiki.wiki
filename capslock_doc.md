@@ -2,6 +2,9 @@
 
 The capslock doc can be found in the `FOR SOF` folder on the computer.
 
+WARNING: The password for this document was uncovered earlier than it was supposed to be. Using the information 
+from this article might spoil your experience.
+
 ## Password
 
 The password was decrypted using the capital letters from the tracklist/songs? (source needed).
@@ -19,9 +22,14 @@ person we are logged in as when we boot in safe mode using the code 93934521.
 ![img_1.png](Resources/capslock_doc/img_1.png)
 ![img_3.png](Resources/capslock_doc/img_3.png)
 
-## Email
+## System Breach Email
 
-If you send an email to the email address, you will receive the following email back:
+If you followed the instructions and are able to send the address an email, 
+you may have received the following response, warning you that this secret was 
+not supposed to be discovered yet. The devs are aware of the community figuring this out 
+the intended way and will likely not follow through on the threats from the email. 
+
+Note: this email address might have been disabled (temporarily).
 
 ```
 *SYSTEM BREACH!* Re: [your email subject]

@@ -4,11 +4,6 @@
 Connection is the first one of the four insights that we will need to master according 
 to the documents in the 'FOR SOF' folder.
 
-![img.png](Resources/insights/insights_omen_curse.png)
-
-Note that this document also states that each insight comes with an omen and a curse. 
-They are currently unknown.
-
 ## Associations
  
 Song: **Top 10 Statues That Cried Blood**

@@ -9,16 +9,17 @@ Some of these articles don't exist yet, sadly!
 - [Universe]
   - [Youtopia]
   - [P.u.s.s-e](./pusse)
+  - [NexGen Corporation](./next-gen-corporation)
 - [Characters]
   - [M8](./m8)
   - [SOF](./sof)
   - [Selene](./selene)
   - [Eve](./eve)
   - [The Archangels]
-    - [Raphael - Connection - Air](Resources/raphael/raphael.md)
-    - [Gabriel - Empathy - Water]
-    - [Michael - Purpose - Fire]
-    - [Uriel - Vision - Earth]
+    - [Raphael - Connection - Air](raphael.md)
+    - [Gabriel - Empathy - Water](gabriel.md)
+    - [Michael - Purpose - Fire](michael.md)
+    - [Uriel - Vision - Earth](uriel.md)
 - [The Four Insights](./insights)
   - [1. Connection](./insight1-connection)
   - [2. Empathy](./insight2-empathy)
@@ -46,3 +47,6 @@ Some of these articles don't exist yet, sadly!
   - Other webpages
   - [Spectrograms](./spectrograms)
   - Promotional Video & Images
+
+It is currently unknown whether any bugs or typos are intentional. They are tracked 
+on [this page](./bugs-typos.md).

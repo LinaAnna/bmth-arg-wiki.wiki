@@ -21,6 +21,14 @@ Please explore their articles for more details.
 
 ## Introduction to the Insights
 
+The [FOR SOF](./for-sof.md) folder contains a document `THEINSIGHTS.doc` that introducees us
+to the insights.
+
+![img.png](Resources/insights/insights_omen_curse.png)
+
+Note that this document states that each insight comes with an omen and a curse. 
+The omens are mentioned in the documents for the insights, but the curses are not.
+
 The following four insights are the ones referred to throughout the ARG. 
 They are assigned numbers according to the folder structure for `FOR SOF`. 
 They make the most sense if read in the original order.
