@@ -64,6 +64,13 @@ The website also includes a few songs and artwork.
 ![nmez](Resources/songs/04 nmez.png)
 6. nmez!
 
+## Website backgrounds
+
+![img.png](Resources/backgrounds/background-green-symbol.png)
+
+One of the wallpapers on the background, with a symbol that appears on 
+the webpage several times.
+
 ## Read More
 
 - [Web browser](./webbrowser.md)
