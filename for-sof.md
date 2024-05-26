@@ -31,7 +31,7 @@ In this audio log Selene says goodbye to [SOF](./sof) after just giving birth to
 than 20 minutes ago. A baby is softly crying/making noises in the background and water is running. 
 She tells SOF that she has to leave and that M8 has saved Selene's life a few times. 
 M8 might even have saved SOF's life one or multiple times by the time she hears this recording. 
-She speaks on how M8's character may scare people off, but that she will protect you. 
+She speaks on how M8's character is 'a little bit crazy', but that she will protect you. 
 Selene says that M8 is hiding the past, but for good reason. 
 
 You can also hear thunder partway through the audio, which upsets the baby, causing Selene to soothe 
