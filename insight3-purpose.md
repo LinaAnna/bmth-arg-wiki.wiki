@@ -7,16 +7,12 @@ Purpose is the third insight, found in the spectrogram of puss-e.
 
 ## Associations
 
-Song: **puss-e**
-Archangel: Michael
-Omen: Vanth: Princess of Death
-Curse: ???
-Direction: South
-Relic: Abramelin's Candle Of Eternal Light
-
-P.u.s.s-e seems to be a drug, implied by instagram posts, a pill bottle at the end of the spectrogram 
-and additional promotional information. The stylization of puss-e (like P.u.s.s-e) is different across the tracklist and different 
-promotional sources.
+- Song: **puss-e**
+- Archangel: Michael
+- Omen: Vanth: Princess of Death
+- Curse: ???
+- Direction: South
+- Relic: Abramelin's Candle Of Eternal Light
 
 # Document in FOR SOF
 

@@ -46,6 +46,8 @@ reference and might not be a clue to the ARG itself.
 
 DIg It contains the QR code that lead to the website, as well as [Insight 4: Vision](./insight4-vision.md).
 
+![img.png](Resources/spectrograms/spectrogram_qr.png)
+
 ## Songs that do not contain spectrograms
 
 The songs that are not mentioned in the section above on NexGen are assumed not to have any hidden images. 

@@ -6,22 +6,42 @@ Some of these articles don't exist yet, sadly!
 - [Puzzles]
   - [The webpage](./webpage)
   - [FOR SOF](./for-sof)
+- [Universe]
+  - [Youtopia]
+  - [P.u.s.s-e](./pusse)
 - [Characters]
   - [M8](./m8)
   - [SOF](./sof)
   - [Selene](./selene)
-  - The Archangels
-    - Raphael - Connection - Air
-    - Gabriel - Empathy - Water
-    - Michael - Purpose - Fire
-    - Uriel - Vision - Earth
+  - [The Archangels]
+    - [Raphael - Connection - Air](Resources/raphael/raphael.md)
+    - [Gabriel - Empathy - Water]
+    - [Michael - Purpose - Fire]
+    - [Uriel - Vision - Earth]
 - [The Four Insights](./insights)
   - [1. Connection](./insight1-connection)
   - [2. Empathy](./insight2-empathy)
   - [3. Purpose](./insight3-purpose)
   - [4. Vision](./insight4-vision)
+- [Album songs]
+  - [[ost] Dreamseeker]
+  - [YOUtopia]
+  - [Kool-Aid (single)]
+  - [Top 10 staTues tHat CriEd bloOd]
+  - [liMOusIne] 
+  - [DArkSide]
+  - [a bulleT w/my namE On]
+  - [[ost] (spi)ritual] 
+  - [n/A] 
+  - [LosT]
+  - [sTraNgeRs] 
+  - [R.i.p (duskCOre RemIx)]
+  - [AmEN!]
+  - [[ost] puss-e](./song-pusse)
+  - [DiE4u]
+  - [DIg It]
 
-- Hints
+- Hints by type
   - Other webpages
   - [Spectrograms](./spectrograms)
   - Promotional Video & Images
