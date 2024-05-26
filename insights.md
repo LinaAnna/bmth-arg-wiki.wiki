@@ -29,13 +29,17 @@ to the insights.
 Note that this document states that each insight comes with an omen and a curse. 
 The omens are mentioned in the documents for the insights, but the curses are not.
 
+All the insights also contains a reference to the four elements: air, water, fire and earth. 
+Additionally, [posts on instagram](./social-posts) indicate that there might 
+be a fifth element we need to identify.
+
 The following four insights are the ones referred to throughout the ARG. 
 They are assigned numbers according to the folder structure for `FOR SOF`. 
 They make the most sense if read in the original order.
 
-1. [Connection](./insight1-connection.md)
-2. [Empathy](./insight2-empathy.md)
-3. [Purpose](./insight3-purpose.md)
-4. [Vision](./insight4-vision.md)
+1. [Connection - Air](./insight1-connection.md)
+2. [Empathy - Water](./insight2-empathy.md)
+3. [Purpose - Fire](./insight3-purpose.md)
+4. [Vision - Earth](./insight4-vision.md)
 
 The fourth document ends with the conclusion that we need to apply the insights.

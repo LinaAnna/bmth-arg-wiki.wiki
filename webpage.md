@@ -26,6 +26,14 @@ The web page leads us to what looks like a personal computer. Here we can find s
 some avatars corresponding to different characters and more. We have a folder on our computer [FOR SOF](./for-sof.md), 
 which will be the next step to unlocking the mysteries of Youtopia.
 
+### Weather Module
+
+![weather.png](weather_update_26_05.png)
+
+The weather as displayed after the 26th of May update.
+
+### Buttons
+
 The page also provides a button to manage your Wi-fi, which will likely be needed to access the browser. 
 The kodek messaging app also states that it needs a connection to the internet.
 

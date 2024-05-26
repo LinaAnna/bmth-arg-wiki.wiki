@@ -41,10 +41,10 @@ to a character.
 
 ## The band members
 
-![Band member tags on NexGen post](Resources/band_member_tags.png)
+![Band member tags on NexGen post](Resources/socials/band_member_tags.png)
 In the NexGen we can see that the band members are all tagged.
 
-![Band member profile pictures.png](Resources/band_member_profiles.png)
+![Band member profile pictures.png](Resources/socials/band_member_profiles.png)
 The band members have also all changed their profile pictures to characters 
 of the game, strongly implying that these are the band's in-universe characters.
 

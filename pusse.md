@@ -6,7 +6,7 @@ P.u.s.s-e seems to be a drug, implied by instagram posts, a pill bottle at the e
 and additional promotional information. The stylization of puss-e (like P.u.s.s-e) is different across the tracklist and different 
 promotional sources.
 
-![img.png](Resources/promotional_image_pusse_youtopia.png)
+![img.png](Resources/socials/promotional_image_pusse_youtopia.png)
 
 ## Read more
 
