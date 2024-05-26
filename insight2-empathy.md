@@ -9,8 +9,8 @@ Empathy is the second insight we gather from the spectograms.
 
 Song: **n/A**
 Element: Water
-Archangel: Gabriel
-Omen: Miseria
+Archangel: [Gabriel](./gabriel.md)
+Omen: [Miseria](./miseria)
 Curse: ???
 Direction: West
 Relic: Guardian Tears

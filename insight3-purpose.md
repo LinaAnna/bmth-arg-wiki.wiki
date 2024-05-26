@@ -8,8 +8,8 @@ Purpose is the third insight, found in the spectrogram of puss-e.
 ## Associations
 
 - Song: **puss-e**
-- Archangel: Michael
-- Omen: Vanth: Princess of Death
+- Archangel: [Michael](./michael)
+- Omen: [Vanth](./vanth): Princess of Death
 - Curse: ???
 - Direction: South
 - Relic: Abramelin's Candle Of Eternal Light

@@ -1,6 +1,6 @@
 # Michael
 
-Michael is one of the archangels. He is linked to [Insight 3: Purpose](./michael). 
+Michael is one of the archangels. He is linked to [Insight 3: Purpose](./insight3-purpose.md). 
 He is user 0011 on the [webpage](./webpage).
 
 ![img.png](img.png)
@@ -21,5 +21,5 @@ He is user 0011 on the [webpage](./webpage).
 
 ## Speculation
 
-The connections between the Christian fate and the various references to 'Kingslayer' could 
+- The connections between the Christian fate and the various references to 'Kingslayer' could 
 indicate that Michael might be a/the Kingslayer?

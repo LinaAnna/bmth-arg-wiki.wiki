@@ -10,7 +10,7 @@ The last insight in the numbered order is Vision. Its spectogram was found in th
 ## Associations
 
 - Song: **DIg It**
-- Archangel: Uriel
+- Archangel: [Uriel](./uriel)
 - Omen: The Babylon
 - Direction: North
 - Relic: Golden Raspberry

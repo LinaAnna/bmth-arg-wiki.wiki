@@ -39,20 +39,20 @@ Some of these articles don't exist yet, sadly!
 - [Album songs]
   - [[ost] Dreamseeker]
   - [YOUtopia]
-  - [Kool-Aid (single)]
-  - [Top 10 staTues tHat CriEd bloOd]
+  - [Kool-Aid (single)](./song-koolaid.md)
+  - [Top 10 staTues tHat CriEd bloOd](./song-top10statues.md)
   - [liMOusIne] 
   - [DArkSide]
   - [a bulleT w/my namE On]
   - [[ost] (spi)ritual] 
-  - [n/A] 
+  - [n/A](./song-na.md)
   - [LosT]
   - [sTraNgeRs] 
   - [R.i.p (duskCOre RemIx)]
   - [AmEN!]
   - [[ost] puss-e](./song-pusse)
   - [DiE4u]
-  - [DIg It]
+  - [DIg It](./song-digit)
 
 - Hints by type
   - Other webpages

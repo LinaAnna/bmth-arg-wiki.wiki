@@ -8,14 +8,14 @@ to the documents in the 'FOR SOF' folder.
  
 Song: **Top 10 Statues That Cried Blood**
 Element: Air
-Archangel: Raphael
-Omen: Pan
+Archangel: [Raphael](./raphael)
+Omen: [Pan](./pan)
 Curse: ???
 Direction: East
-Relic: Pan's Flute
+Relic: [Pan](./pan)'s Flute
 
 **Top 10 Statues That Cried Blood** also has a lyric video with inconsistent capitalization, 
-possibly indicating another code.
+possibly indicating another code (might lead to [capslock doc](./capslock_doc.md). 
 
 ## Document in FOR SOF
 
