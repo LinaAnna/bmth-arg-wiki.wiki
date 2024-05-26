@@ -4,6 +4,8 @@ Sof is the girl from the cover art. She is referred to as such in several descri
 on the Horizon merch website.
 
 ![img.png](Resources/webpage/album_cover.png)
+![img.png](Resources/sof/nex_gen_sof_shirt.png)
+![img_1.png](Resources/sof/nex_gen_sof_backpack.png)
 
 While she originated from earth, as stated by M8, she does not currently seem to reside there.
 
