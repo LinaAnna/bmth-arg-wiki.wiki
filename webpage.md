@@ -28,7 +28,10 @@ which will be the next step to unlocking the mysteries of Youtopia.
 
 ### Weather Module
 
-![weather.png](weather_update_26_05.png)
+![Before weather update](weather_2605_old.png)
+The weather as displayed before the 26th of May update.
+
+![After weather update](weather_update_26_05.png)
 
 The weather as displayed after the 26th of May update.
 
