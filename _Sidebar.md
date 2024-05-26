@@ -37,22 +37,22 @@ Some of these articles don't exist yet, sadly!
   - [3. Purpose](./insight3-purpose)
   - [4. Vision](./insight4-vision)
 - [Album songs]
-  - [[ost] Dreamseeker]
-  - [YOUtopia]
-  - [Kool-Aid (single)](./song-koolaid.md)
-  - [Top 10 staTues tHat CriEd bloOd](./song-top10statues.md)
-  - [liMOusIne] 
-  - [DArkSide]
-  - [a bulleT w/my namE On]
-  - [[ost] (spi)ritual] 
-  - [n/A](./song-na.md)
-  - [LosT]
-  - [sTraNgeRs] 
-  - [R.i.p (duskCOre RemIx)]
-  - [AmEN!]
-  - [[ost] puss-e](./song-pusse)
-  - [DiE4u]
-  - [DIg It](./song-digit)
+  - [01. [ost] Dreamseeker](./song-dreamseeker)
+  - [02. YOUtopia](./song-youtopia)
+  - [03. Kool-Aid (single)](./song-koolaid)
+  - [04. Top 10 staTues tHat CriEd bloOd](./song-top10statues)
+  - [05. liMOusIne](./song-limousine)
+  - [06. DArkSide](./song-darkside)
+  - [07. a bulleT w/my namE On](./song-abwmno)
+  - [08. [ost] (spi)ritual](./song-spiritual)
+  - [09. n/A](./song-na)
+  - [10. LosT](./song-lost)
+  - [11. sTraNgeRs](./song-strangers)
+  - [12. R.i.p (duskCOre RemIx)](./song-rip)
+  - [13. AmEN!](./song-amen)
+  - [14. [ost] puss-e](./song-pusse)
+  - [15. DiE4u](./song-die4u)
+  - [16. DIg It](./song-digit)
 
 - Hints by type
   - Other webpages

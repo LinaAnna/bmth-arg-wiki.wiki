@@ -37,7 +37,7 @@ Wi-fi options menu
 
 Website button with M8 on it shows us some system information.
 
-![System specs?.png](system_specs.png)
+![System specs?.png](Resources/webpage/system_specs.png)
 
 The last button in the row shows us what looks like system specifications, including the 
 serial number we used to access the webpage.

@@ -3,7 +3,7 @@
 Michael is one of the archangels. He is linked to [Insight 3: Purpose](./insight3-purpose.md). 
 He is user 0011 on the [webpage](./webpage).
 
-![img.png](img.png)
+![img.png](Resources/michael/michael.png)
 
 ## Christian Faith
 
