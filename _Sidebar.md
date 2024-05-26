@@ -11,7 +11,7 @@ Some of these articles don't exist yet, sadly!
   - [Youtopia]
   - [P.u.s.s-e](./pusse)
   - [NexGen Corporation](./nex-gen-corporation)
-- [Characters]
+- [Characters](./characters)
   - [SOF](./sof)
   - [0000 Eve](./eve)
   - [0001 Vegan](./vegan)
@@ -57,6 +57,7 @@ Some of these articles don't exist yet, sadly!
 
 - Hints by type
   - Other webpages
+  - [Social Media Posts](./social-posts)
   - [Spectrograms](./spectrograms)
 
 It is currently unknown whether any bugs or typos are intentional. They are tracked 
