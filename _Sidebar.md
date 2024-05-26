@@ -1,6 +1,6 @@
 # Navigation
 
-Welcome to this (currently very small) wiki about BMTH's NexGen ARG. This is a work in progress.
+Some of these articles don't exist yet, sadly!
 
 - [The webpage](./webpage)
 - [SOF](./sof)
