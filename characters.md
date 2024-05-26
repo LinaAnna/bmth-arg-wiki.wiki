@@ -35,6 +35,10 @@ The following characters are omens of the [insights](./insights):
 Uriel's insight is Vision, which has the omen 'the Babylon'. It is unknown whether this refers 
 to a character.
 
+## Strassman
+
+![img.png](Resources/strassman.png)
+
 ## The band members
 
 ![Band member tags on NexGen post](Resources/band_member_tags.png)
