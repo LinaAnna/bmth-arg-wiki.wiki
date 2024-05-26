@@ -5,11 +5,12 @@ Some of these articles don't exist yet, sadly!
 - [Wiki Front Page](./Home)
 - [Puzzles]
   - [The webpage](./webpage)
-  - [FOR SOF](./for-sof)
+  - [FOR SOF folder](./for-sof)
+  - Wi-Fi password (unknown)
 - [Universe]
   - [Youtopia]
   - [P.u.s.s-e](./pusse)
-  - [NexGen Corporation](./next-gen-corporation)
+  - [NexGen Corporation](./nex-gen-corporation)
 - [Characters]
   - [SOF](./sof)
   - [0000 Eve](./eve)
@@ -39,12 +40,12 @@ Some of these articles don't exist yet, sadly!
 - [Album songs]
   - [01. [ost] Dreamseeker](./song-dreamseeker)
   - [02. YOUtopia](./song-youtopia)
-  - [03. Kool-Aid (single)](./song-koolaid)
+  - [03. Kool-Aid](./song-koolaid)
   - [04. Top 10 staTues tHat CriEd bloOd](./song-top10statues)
   - [05. liMOusIne](./song-limousine)
   - [06. DArkSide](./song-darkside)
   - [07. a bulleT w/my namE On](./song-abwmno)
-  - [08. [ost] (spi)ritual](./song-spiritual)
+  - [08. [ost] (spi)ritual](./song-spiritual.md)
   - [09. n/A](./song-na)
   - [10. LosT](./song-lost)
   - [11. sTraNgeRs](./song-strangers)
@@ -57,7 +58,6 @@ Some of these articles don't exist yet, sadly!
 - Hints by type
   - Other webpages
   - [Spectrograms](./spectrograms)
-  - Promotional Video & Images
 
 It is currently unknown whether any bugs or typos are intentional. They are tracked 
 on [this page](./bugs-typos.md).

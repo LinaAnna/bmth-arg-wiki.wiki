@@ -28,3 +28,8 @@ Password: `empathy`
 ![img_10.png](Resources/empathy/img_10.png)
 ![img_11.png](Resources/empathy/img_11.png)
 ![img_12.png](Resources/empathy/img_12.png)
+
+## Read More
+
+- [Gabriel](./gabriel.md)
+- [Miseria](./miseria)
