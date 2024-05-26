@@ -18,5 +18,5 @@ Some of these articles don't exist yet, sadly!
   - Uriel - Vision - Earth
 - Hints
   - Other webpages
-  - [Spectrograms](./spectrograms.md)
+  - [Spectrograms](./spectrograms)
   - Promotional Video & Images
