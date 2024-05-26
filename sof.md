@@ -3,7 +3,7 @@
 Sof is the girl from the cover art. She is referred to as such in several descriptions 
 on the Horizon merch website.
 
-![img.png](../Resources/webpage/album_cover.png)
+![img.png](Resources/webpage/album_cover.png)
 
 ## Accessing M8
 
@@ -20,4 +20,4 @@ She is theorized to also be on the cover of Post Human: Survival Horror. The Nex
 seems to show her with her third eye sewn shut. While the timeline is generally assumed to be 
 linear (i.e. PH1 comes before PH2 in the timeline), there is still some discussion around the timeline.
 
-![img.png](../Resources/sof/img.png)
+![img.png](Resources/sof/img.png)
