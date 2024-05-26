@@ -1,6 +1,12 @@
 # FOR SOF
 
-`FOR SOF` is a folder in the ARG that can be accessed on the computer.
+![img.png](Resources/for-sof/for_sof_password_prompt.png)
+
+`FOR SOF` is a folder in the ARG that can be accessed on the computer. It is password 
+protected and was found on 26-05-2024 to require the password `past` to access.
+
+M8 says "You have 132 documents and one audio log" when you open the folder. This doesn't 
+match the contents of what we see (at least not yet).
 
 ![img.png](Resources/for-sof/img.png)
 ![img_11.png](Resources/for-sof/img_11.png)
@@ -8,6 +14,29 @@
 It contains documents on the [four insights](./insights.md) and many more.
 
 ## msgforsoff.aiff
+
+Partial audio transcript:
+```
+Hi Sof, this is Selene. 
+I'm here, I'm your mother. Im recording this message while holding you.
+Staring into your eyes. Trying to contemplate how the hell I'm going to do this. 
+Because even though you are the most beautiful creature I have ever seen, 
+even though I gave birth to you less than twenty minutes ago, I have to leave you. 
+Just saying those words will destroy me more than you will ever know. But one day 
+I hope you'll at least be able to understand.
+```
+[Note: if someone could contribute a full transcription that would be great.]
+
+In this audio log Selene says goodbye to [SOF](./sof) after just giving birth to her less 
+than 20 minutes ago. A baby is softly crying/making noises in the background and water is running. 
+She tells SOF that she has to leave and that M8 has saved Selene's life a few times. 
+M8 might even have saved SOF's life one or multiple times by the time she hears this recording. 
+She speaks on how M8's character may scare people off, but that she will protect you. 
+Selene says that M8 is hiding the past, but for good reason. 
+
+You can also hear thunder partway through the audio, which upsets the baby, causing Selene to soothe 
+her. Near the end of the recording an alarm goes off, which prompts Selene to say that's her cue, 
+say a few more words goodbye and then end the recording.
 
 ![img_3.png](Resources/for-sof/img_3.png)
 

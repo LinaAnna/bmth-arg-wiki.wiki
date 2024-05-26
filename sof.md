@@ -11,7 +11,8 @@ Access was gained to Multidimensional Navigator 8 (M8) through a QR code
 
 ## FOR SOF
 
-`FOR SOF` was a puzzle in the ARG that was solved shortly after its inception.
+`FOR SOF` was a puzzle in the ARG that was solved shortly after its inception. This refers to a folder on the 
+computer of the [webpage](./webpage), which can be opened using the password `past`.
 
 ## Speculation
 
