@@ -42,6 +42,28 @@ Website button with M8 on it shows us some system information.
 The last button in the row shows us what looks like system specifications, including the 
 serial number we used to access the webpage.
 
+## Website songs
+
+The website also includes a few songs and artwork.
+
+![GLOBAL DESTRUCTION](Resources/songs/global_destruction.png)
+1. GLOBAL DESTRUCTION
+
+![AY00000](Resources/songs/AY00000.png)
+2. AY00000
+
+![Kool-Aid 8-bit](Resources/songs/kool8.png)
+3. KOOLAID(8-BIT)
+
+![dwt Devil](Resources/songs/06.png)
+4. d.w.t. DEVIL
+
+![WRIST](Resources/songs/WRIST_ARTWORK.png)
+5. WRIST
+
+![nmez](Resources/songs/04 nmez.png)
+6. nmez!
+
 ## Read More
 
 - [Web browser](./webbrowser.md)
