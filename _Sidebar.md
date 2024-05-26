@@ -7,9 +7,9 @@ Some of these articles don't exist yet, sadly!
   - [The webpage](./webpage)
   - [FOR SOF](./for-sof)
 - [Characters]
-  - [M8](characters/m8)
-  - [SOF](characters/sof)
-  - [Selene](characters/selene)
+  - [M8](./characters/m8)
+  - [SOF](./characters/sof)
+  - [Selene](./characters/selene)
   - The Archangels
     - Raphael - Connection - Air
     - Gabriel - Empathy - Water
