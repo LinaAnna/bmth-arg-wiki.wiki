@@ -2,8 +2,7 @@
 
 ![Genesis Storyline Image.png](Resources/genesis-storyline.png)
 
-THIS ARTICLE HAS NO LINKS GOING IN BECAUSE I HAVEN'T LOCATED THE SOURCE. 
-Supposedly from Instagram?
+Source: [Oli's instagram](https://www.instagram.com/p/CtUpM05MsXl/?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D&img_index=7)
 
 Article content (original spelling):
 ```

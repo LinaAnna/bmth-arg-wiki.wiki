@@ -55,9 +55,10 @@ Some of these articles don't exist yet, sadly!
   - [15. DiE4u](./song-die4u)
   - [16. DIg It](./song-digit)
 
-- Hints by type
+- Other
   - Other webpages
   - [Social Media Posts](./social-posts)
+  - [Genesis Storyline](./genesis-storyline)
   - [Spectrograms](./spectrograms)
 
 It is currently unknown whether any bugs or typos are intentional. They are tracked 
