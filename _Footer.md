@@ -1,0 +1,1 @@
+This is a hobby project documenting the progress of the BTMH NexGen ARG. All of the assets belong to Sony Music and Bring Me The Horizon.
