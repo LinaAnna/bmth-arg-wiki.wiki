@@ -5,6 +5,13 @@ on the Horizon merch website.
 
 ![img.png](Resources/webpage/album_cover.png)
 
+While she originated from earth, as stated by M8, she does not currently seem to reside there.
+
+*"I can also chat with our home planet; Earth. Realtime data transfer straight to the all powerful and all glorious EVE! 
+She's the big boss. The head honcho. The one pulling the strings! Anything we find, Eve knows about it instantly. 
+So, no pressure."*
+- M8 when prompted with "Who are u?"
+
 ## Accessing M8
 
 Access was gained to Multidimensional Navigator 8 (M8) through a QR code 

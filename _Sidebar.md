@@ -13,6 +13,7 @@ Some of these articles don't exist yet, sadly!
   - [M8](./m8)
   - [SOF](./sof)
   - [Selene](./selene)
+  - [Eve](./eve)
   - [The Archangels]
     - [Raphael - Connection - Air](Resources/raphael/raphael.md)
     - [Gabriel - Empathy - Water]
