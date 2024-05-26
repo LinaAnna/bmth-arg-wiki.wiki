@@ -2,6 +2,7 @@
 
 Some of these articles don't exist yet, sadly!
 
+- [Wiki Front Page](./Home.md)
 - [The webpage](./webpage)
 - [SOF](./sof)
   - [FOR SOF](./for-sof)
@@ -15,7 +16,7 @@ Some of these articles don't exist yet, sadly!
   - Gabriel - Empathy - Water
   - Michael - Purpose - Fire
   - Uriel - Vision - Earth
-- [Hints]
-  - [Other webpages]
-  - [Spectrogram]
-  - [Promotional Video & Images]
+- Hints
+  - Other webpages
+  - Spectrogram
+  - Promotional Video & Images
