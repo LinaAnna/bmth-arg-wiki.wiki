@@ -2,14 +2,12 @@
 
 The capslock doc can be found in the `FOR SOF` folder on the computer.
 
-WARNING: The password for this document was uncovered earlier than it was supposed to be. Using the information 
+**(SPOILER) WARNING**: The password for this document was uncovered earlier than it was supposed to be. Using the information 
 from this article might spoil your experience.
 
-## Password
+![](Resources/m8/mad_m8.png)
 
-The password was decrypted using the capital letters from the tracklist/songs? (source needed).
-
-`DEKODE THE MATRIX TO ATTAIN YOUR CONCEALED ORIGINS`
+Enjoy this picture of buff M8 as a buffer between you and the spoilers.
 
 ## Contents
 
@@ -21,6 +19,12 @@ person we are logged in as when we boot in safe mode using the code 93934521.
 ![img.png](Resources/capslock_doc/img.png)
 ![img_1.png](Resources/capslock_doc/img_1.png)
 ![img_3.png](Resources/capslock_doc/img_3.png)
+
+## Decrypting the password
+
+The password was decrypted using the capital letters from the tracklist/songs? (source needed).
+
+`DEKODE THE MATRIX TO ATTAIN YOUR CONCEALED ORIGINS`
 
 ## System Breach Email
 
