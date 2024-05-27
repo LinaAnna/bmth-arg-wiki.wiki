@@ -1,8 +1,14 @@
 # DIg It (Song)
 
 DIg It is the final song on the album. It contains dialogue and hints from mate after a period of silence
-(93 seconds? source needed). [Insight 4: Vision](./insight4-vision) can be found in the [spectrogram](./spectrograms), 
+(93 seconds). [Insight 4: Vision](./insight4-vision) can be found in the [spectrogram](./spectrograms), 
 as well as the [QR code](./webpage#qr-code) that lead users to the webpage, starting the ARG.
+
+## 93 second silence
+
+![img.png](Resources/songs/silence93.png)
+
+The number 93 appears often, like in these 93 seconds of silence.
 
 ## Read More
 

@@ -7,7 +7,7 @@ screenshots from Bring Me The Horizon's official instagram.
 
 ### May 25th 2024
 
-![img_1.png](instagram_25_05.png)
+![img_1.png](Resources/socials/instagram_25_05.png)
 
 [Post on Instagram](https://www.instagram.com/p/C7ZXq3ftmhM/?img_index=1)
 
@@ -42,7 +42,7 @@ BMTH post a [teaser](https://www.instagram.com/p/C6Y8NdqCLIG) for YOUtopia live.
 
 ### April 29th 2024
 
-![img.png](instagram_29_04.png)
+![img.png](Resources/socials/instagram_29_04.png)
 
 [Post on Instagram](https://www.instagram.com/p/C6WlVPXCRD_/?img_index=1)
 
