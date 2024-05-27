@@ -27,7 +27,7 @@ Some of these articles don't exist yet, sadly!
   - [0011 Michael - Purpose - Fire](./michael)
   - [0012 Pickles](./pickles)
   - [0013 Madman](./madman)
-  - [0014 Strassman](./strassman.md)
+  - [0014 Strassman](./strassman)
   - [0015 - Ren](./ren)
   - [0016 - Iara](./Iara)
   - [0017 - Gabriel - Empathy - Water](./gabriel)
@@ -62,4 +62,4 @@ Some of these articles don't exist yet, sadly!
   - [Spectrograms](./spectrograms)
 
 It is currently unknown whether any bugs or typos are intentional. They are tracked 
-on [this page](./bugs-typos.md).
+on [this page](./bugs-typos).
