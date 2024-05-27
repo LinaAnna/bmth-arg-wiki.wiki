@@ -13,6 +13,9 @@ match the contents of what we see (at least not yet).
 
 It contains documents on the [four insights](./insights.md) and many more.
 
+Note: currently there are no arrows or scrollbar to navigate the folder. This 
+may be a [bug](./bugs-typos).
+
 ## msgforsoff.aiff
 
 Audio transcript (adapted from Discord user @KKChamps)
@@ -91,16 +94,23 @@ say a few more words goodbye and then end the recording.
 
 ## StrassmanCONFIDENTIALPRT007.CODEC
 
-A document in the folder. It seems to be connected to an insight and a password can be entered.
+A document in the folder. The password screen used to be a placeholder, 
+but was changed on the 27th of May to include a picture of the user we know 
+as [Strassman](./strassman).
 
-![img_1.png](Resources/for-sof/img_1.png)
+![img.png](img.png)
 
-The same prompt with the same amount of spaces can be seen for the other password protected documents. 
-This excludes the insights documents, which have their own unique screen.
+The password to this file was found to be `karl strassman`, his full name, 
+which was found in reversed audio from [a bulleT w/my namE On](./song-abwmno).
 
 ## YOUTOPIA_selenes_map.vis
 
 Password protected.
+
+![Password screen for most files](Resources/for-sof/img_1.png)
+
+Currently the other files seem to have a screen that seems to be a placeholder, 
+appearing for the Karl Strassman file before the May 27th update.
 
 ## Selene_Journey_Log_01.memo
 
@@ -232,7 +242,12 @@ Password protected.
 
 ## Corrupt files
 
-There are 18 corrupted files currently. They are all labeled `[CORRUPTED]` If you click on any of these, M8 will tell you 
-"Hey, I'm working on these. Come back later." (26/05/2024).
+There are 18 corrupted files currently. They are all labeled `[CORRUPTED]` If you click on any of these, M8 will tell you one 
+of the following phrases:
+- "This file is F'd up pretty bad. Don't worry, I can fix anything. Just check back later."
+- "Hey, I'm working on these. Come back later."
+- "Dude, don't you know what corrupted means? Give me some time!"
 
-Repeated prompts will cause M8 to sometimes say "Dude, don't you know what corrupted means? Give me some time!".
+![img.png](Resources/for-sof/corrupted_files.png)
+
+After update on 26/05/2024, corrupted files now show this screen.
