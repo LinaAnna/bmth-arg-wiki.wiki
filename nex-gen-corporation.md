@@ -17,3 +17,15 @@ Embrace the future with us, where the only limit is your imagination!
 But between me and you, don't buy their bluetooth socks... They're fucking dogshit!*
 ```
 M8 when prompted on NexGen
+
+## NEX GEN study
+
+The following segment was transcribed from the Genesis storyline Oli posted on Instagram:
+
+*"NEX GEN was a scientific study, researching the next step in the evolution of the human race. 
+It emplored people to come forward to help unlock the mysteries of evolution. The scientists 
+built a stae of the art advanced A.I research engine named [E.V.E](./eve) designed to conduct mass 
+experiments on humans and use deep learning to rapidly progress research. After NEX GEN went 
+wrong and produced mutations the scientists abandonded the project and attempted to shut down E.V.E."*
+
+[See full article](./genesis-storyline)
