@@ -11,6 +11,7 @@ Some of these articles don't exist yet, sadly!
   - [Youtopia]
   - [P.u.s.s-e](./pusse)
   - [NexGen Corporation](./nex-gen-corporation)
+  - Church of Genxsis
 - [Characters](./characters)
   - [SOF](./sof)
   - [0000 Eve](./eve)
