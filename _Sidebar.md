@@ -8,10 +8,10 @@ Some of these articles don't exist yet, sadly!
   - [FOR SOF folder](./for-sof)
   - Wi-Fi password (unknown)
 - [Universe]
-  - [Youtopia]
+  - [Youtopia](./youtopia)
   - [P.u.s.s-e](./pusse)
   - [NexGen Corporation](./nex-gen-corporation)
-  - Church of Genxsis
+  - [Church of Genxsis](./church)
 - [Characters](./characters)
   - [SOF](./sof)
   - [0000 Eve](./eve)
