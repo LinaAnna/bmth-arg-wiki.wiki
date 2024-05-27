@@ -37,7 +37,9 @@ to a character.
 
 ## Strassman
 
-![img.png](Resources/strassman.png)
+A doctor working with [Eve](./eve).
+
+![img.png](Resources/strassman/strassman.png)
 
 ## The band members
 
