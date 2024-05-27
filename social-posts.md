@@ -1,9 +1,23 @@
 # Socials posts
 
-## Instagram
+The following article contains references to several social media accounts. Of course, 
+these accounts belong to real people, please **do not contact them**.
+
+The band members have all updated their profile pictures and have a corresponding characters 
+in the ARG universe, being [Syko (Sykes)](./syko), [Vegan (Kean)](./vegan), [Madman (Malia)](./madman) 
+and [Pickles (Nicholls)](./pickles). There may be hidden clues in the band members' **public posts** 
+and lore about NexGen has been shared on Oli's profile before.
+
+![Band member profile pictures corresponding to in-universe characters](Resources/socials/band_member_profiles.png)
+
+The band themselves post on at least Instagram and Facebook (which may be better in terms of picture 
+quality).
+
+## Reversed Socials Timeline
 
 The following section highlights some (seemingly) ARG-related 
-screenshots from Bring Me The Horizon's official instagram.
+social media screenshots from Bring Me The Horizon's official channels. Note that some posts may not be included 
+at the time of writing. The timeline goes from most to least recent.
 
 ### May 25th 2024
 
@@ -64,9 +78,52 @@ Character recognizes as Gatinha (portuguese for female cat). Cat
 recognized as Gathinho (male cat). Drink recognized as 
 caipirinha de sangue (caipirinha = cocktail, de sangue = of blood).
 
+## April 24th 2024
+
+![First slide of post](Resources/socials/insta_24_04_1.png)
+
+![Second slide of post](Resources/socials/insta_24_04_02.png)
+
+![img_1.png](Resources/socials/insta_24_04_04.png)
+
+*"Before the flames the pentagram, within the flames the six rayed star"* can be made out in the bottom text.
+
+![img_2.png](Resources/socials/24_04_08.png)
+
+This same post contains a compass that may relate to [the four insights](./insights)
+
+[Post on Instagram](https://www.instagram.com/p/C6KEiyoiBfe/?img_index=1)
+
+BMTH post this on Instagram with the band members, @jontiwild and @jacobharrycarter tagged.
+
+## April 22th 2024
+
+![Longsleeve T-shirt merch photo.png](insta_22_04.png)
+
+[Post on Instagram](https://www.instagram.com/p/C6Eg7_kivy_/?img_index=7)
+
+A post is made including merch where the names of the [Archangels](./characters#the-archangels) 
+can be spotted on slide 7.
+
+## April 21st 2024
+
+[Post on Instagram](https://www.instagram.com/p/C6BjP-Hipa_/?img_index=7) with the 
+caption 𝘿𝙧𝙚𝙖𝙢𝙨𝙚𝙚𝙠𝙚𝙧! [𝙢𝙚𝙡𝙗𝙤𝙪𝙧𝙣𝙚]. Seems to contain mostly concert footage.
+
+## April 20th 2024
+
+![img_1.png](img_1.png)
+
+A photo with the recurring number 33 was posted, including tags for the band members, 
+@jontiwild and @jacobharrycarter tagged.
+
 ## April 16th 2024 - Night of Pan
 
-![Night of Pan.png](Resources/socials/nightofpan1.png)
-![img_1.png](Resources/socials/nightofpan2.png)
+![Night of Pan post](Resources/socials/nightofpan1.png)
+![Night of Pan post](Resources/socials/nightofpan2.png)
+
 Location: Qudos Bank Arena
+
+"Night of Pan" likely refers to the character [Pan](./pan), who is the omen 
+of the [Connection insight](./insight1-connection.md).
 
