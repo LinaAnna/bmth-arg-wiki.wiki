@@ -59,7 +59,8 @@ The songs found on the website do not seem to contain any more hidden spectrogra
 
 ### Post Human: Survival Horror
 
-This album does not seem to contain anything of note in the spectrograms.
+The album [Post Human: Survival Horror](./ph-survival-horror) does not seem to contain anything of note in the spectrograms. The exception 
+to this might be "Itch for the Cure", as some interesting patterns have been spotted there.
 
 ### Amo
 

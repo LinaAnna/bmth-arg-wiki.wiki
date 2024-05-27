@@ -3,7 +3,7 @@
 Sof is the girl from the cover art. She is referred to as such in several descriptions 
 on the Horizon merch website.
 
-![img.png](Resources/webpage/album_cover.png)
+![img.png](Resources/album_cover.png)
 ![img.png](Resources/sof/nex_gen_sof_shirt.png)
 ![img_1.png](Resources/sof/nex_gen_sof_backpack.png)
 

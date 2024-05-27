@@ -3,6 +3,11 @@
 The following article contains references to several social media accounts. Of course, 
 these accounts belong to real people, please **do not contact them**.
 
+Only posts that have not directly been linked to an article are contained here. If a post 
+links directly to the lore, it will be mentioned in the relevant article.
+
+## Band member's Instagram
+
 The band members have all updated their profile pictures and have a corresponding characters 
 in the ARG universe, being [Syko (Sykes)](./syko), [Vegan (Kean)](./vegan), [Madman (Malia)](./madman) 
 and [Pickles (Nicholls)](./pickles). There may be hidden clues in the band members' **public posts** 
@@ -10,14 +15,22 @@ and lore about NexGen has been shared on Oli's profile before.
 
 ![Band member profile pictures corresponding to in-universe characters](Resources/socials/band_member_profiles.png)
 
-The band themselves post on at least Instagram and Facebook (which may be better in terms of picture 
+The band themselves post on at least Instagram, YouTube and Facebook (which may be better in terms of picture 
 quality).
 
-## Reversed Socials Timeline
+## Timeline
 
 The following section highlights some (seemingly) ARG-related 
 social media screenshots from Bring Me The Horizon's official channels. Note that some posts may not be included 
 at the time of writing. The timeline goes from most to least recent.
+
+## May 27th 2024
+
+[Bring Me The Horizon - 01BMTHS7-TooMuchMelody](https://www.youtube.com/watch?v=QBouIfEIChU)
+is released on YouTube, with the introduction containing some information that shows 
+information about [M8]'s database (can be deduced from code shown in the intro).
+
+![M8s database](Resources/m8/M8s_database.png)
 
 ### May 25th 2024
 
@@ -65,9 +78,13 @@ and the [fifth element](./insights.md). The caption is "𝙏𝙝𝙚 𝙂𝙤�
 
 ### April 26th 2024
 
-[Post on Instagram](https://www.instagram.com/p/C6PG0zNiWV4/)
+[Post on Instagram](https://www.instagram.com/p/C6PG0zNiWV4/). Connections to ARG unknown.
 
-Connections to ARG unknown.
+![img_2.png](Resources/connection/horizon-merch-connection1.png)
+
+The first insight was revealed to be connection on a 
+[Facebook post](https://www.facebook.com/photo/?fbid=979801893503451&set=pb.100044209477369.-2207520000)
+on the 26th of April 2024.
 
 ### April 25th 2024
 
@@ -76,7 +93,14 @@ Location: Allianz Parque
 
 Character recognizes as Gatinha (portuguese for female cat). Cat 
 recognized as Gathinho (male cat). Drink recognized as 
-caipirinha de sangue (caipirinha = cocktail, de sangue = of blood).
+caipirinha de sangue (caipirinha = cocktail, de sangue = of blood). Posted on 
+Instagram and Facebook.
+
+![](Resources/socials/25april.jpg)
+
+The following post also appeared on [Facebook](https://www.facebook.com/photo/?fbid=979038246913149&set=pb.100044209477369.-2207520000), 
+interestingly containing lyrics from [sTraNgeRs](./song-strangers.md) and Parasite Eve  
+from Post Human: Survival Horror.
 
 ## April 24th 2024
 
@@ -98,7 +122,7 @@ BMTH post this on Instagram with the band members, @jontiwild and @jacobharrycar
 
 ## April 22th 2024
 
-![Longsleeve T-shirt merch photo.png](insta_22_04.png)
+![Longsleeve T-shirt merch photo.png](Resources/socials/insta_22_04.png)
 
 [Post on Instagram](https://www.instagram.com/p/C6Eg7_kivy_/?img_index=7)
 
@@ -112,7 +136,7 @@ caption 𝘿𝙧𝙚𝙖𝙢𝙨𝙚𝙚𝙠𝙚𝙧! [𝙢𝙚𝙡𝙗𝙤𝙪�
 
 ## April 20th 2024
 
-![img_1.png](img_1.png)
+![img_1.png](Resources/socials/instagram_type-nx_x33.png)
 
 A photo with the recurring number 33 was posted, including tags for the band members, 
 @jontiwild and @jacobharrycarter tagged.

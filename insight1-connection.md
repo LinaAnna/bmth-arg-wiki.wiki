@@ -29,3 +29,11 @@ Password: `connection`
 ![img_4.png](Resources/connection/connection6.png)
 ![img_5.png](Resources/connection/connection7.png)
 ![img_6.png](Resources/connection/connection8.png)
+
+## Mention in Facebook post
+
+![img_2.png](Resources/connection/horizon-merch-connection1.png)
+
+The first insight was revealed to be connection on a 
+[Facebook post](https://www.facebook.com/photo/?fbid=979801893503451&set=pb.100044209477369.-2207520000)
+on the 26th of April 2024.

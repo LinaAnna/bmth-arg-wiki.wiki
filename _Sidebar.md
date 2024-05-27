@@ -37,7 +37,8 @@ Some of these articles don't exist yet, sadly!
   - [2. Empathy](./insight2-empathy)
   - [3. Purpose](./insight3-purpose)
   - [4. Vision](./insight4-vision)
-- [Album songs]
+- Music
+  - [Post Human: Survival Horror](./ph-survival-horror)
   - [01. [ost] Dreamseeker](./song-dreamseeker)
   - [02. YOUtopia](./song-youtopia)
   - [03. Kool-Aid](./song-koolaid)
@@ -45,7 +46,7 @@ Some of these articles don't exist yet, sadly!
   - [05. liMOusIne](./song-limousine)
   - [06. DArkSide](./song-darkside)
   - [07. a bulleT w/my namE On](./song-abwmno)
-  - [08. [ost] (spi)ritual](./song-spiritual.md)
+  - [08. [ost] (spi)ritual](./song-spiritual)
   - [09. n/A](./song-na)
   - [10. LosT](./song-lost)
   - [11. sTraNgeRs](./song-strangers)
@@ -54,9 +55,9 @@ Some of these articles don't exist yet, sadly!
   - [14. [ost] puss-e](./song-pusse)
   - [15. DiE4u](./song-die4u)
   - [16. DIg It](./song-digit)
-
-- Other
-  - Other webpages
+  
+- Other sources
+  - [Other webpages](./other-webpages)
   - [Social Media Posts](./social-posts)
   - [Genesis Storyline](./genesis-storyline)
   - [Spectrograms](./spectrograms)
