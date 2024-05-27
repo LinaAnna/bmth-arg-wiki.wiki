@@ -8,7 +8,7 @@ as well as the [QR code](./webpage#qr-code) that lead users to the webpage, star
 
 ![img.png](Resources/songs/silence93.png)
 
-The number 93 appears often, like in these 93 seconds of silence.
+The number 93 often appears, like in these 93 seconds of silence.
 
 ## Read More
 
