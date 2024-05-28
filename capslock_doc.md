@@ -11,13 +11,18 @@ Enjoy this picture of buff M8 as a buffer between you and the spoilers.
 
 ## Contents
 
-We find a storage crate that belongs to Selene. From the messages we see in the Kodek, it seems that Selene is the 
-person we are logged in as when we boot in safe mode using the code 93934521.
+We find a storage crate that belongs to [Selene](./selene). From the messages we see in the Kodek, 
+it seems that Selene is the person we are logged in as when we boot in safe mode using the 
+code 93934521.
 
 ![img.png](Resources/capslock_doc/crate.png)
 ![img.png](Resources/capslock_doc/crate_selene.png)
 ![img.png](Resources/capslock_doc/img.png)
 ![img_1.png](Resources/capslock_doc/img_1.png)
+
+**!!! DO NOT SEND AN EMAIL TO THIS ADDRESS, IT IS A PLACEHOLDER AND 
+WAS NEVER MEANT TO BE FOUND !!!**
+
 ![img_3.png](Resources/capslock_doc/img_3.png)
 
 ## Decrypting the password
@@ -28,12 +33,11 @@ The password was decrypted using the capital letters from the tracklist/songs? (
 
 ## System Breach Email
 
-If you followed the instructions and are able to send the address an email, 
-you may have received the following response, warning you that this secret was 
-not supposed to be discovered yet. The devs are aware of the community figuring this out 
-the intended way and will likely not follow through on the threats from the email. 
-
-Note: this email address might have been disabled (temporarily).
+If you followed the instructions in the past, you may have received the following response, 
+warning you that this secret was not supposed to be discovered yet. The email address was 
+confirmed by the official moderators to be a placeholder. While they are aware of the 
+community figuring this out the intended way, they have asked us **not to email the 
+placeholder address anymore**.
 
 ```
 *SYSTEM BREACH!* Re: [your email subject]
@@ -79,3 +83,8 @@ So stop being a dipshit, and play fair!
           |      /  \      |
           |    /     \     |
 ```
+
+The email ends with an ASCII art rendering of M8, which has been screencaptured to preserve this 
+authentic artwork.
+
+![img.png](Resources/m8/buffm8.png)
