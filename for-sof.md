@@ -69,7 +69,6 @@ I love you. I love you. I.. I’m sorry.
 
 [alarm still blaring, beep before recording ends]
 ```
-[Note: if someone could contribute a full transcription that would be great.]
 
 In this audio log Selene says goodbye to [SOF](sof.md) after just giving birth to her less 
 than 20 minutes ago. A baby is softly crying/making noises in the background and water is running. 
@@ -102,6 +101,10 @@ as [Strassman](./strassman).
 
 The password to this file was found to be `karl strassman`, his full name, 
 which was found in reversed audio from [a bulleT w/my namE On](./song-abwmno).
+
+## DREADITScreenshot 2051.1.5.59.43.vis
+
+[See the page on the DREADIT file](./dreadit)
 
 ## YOUTOPIA_selenes_map.vis
 
