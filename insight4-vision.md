@@ -15,6 +15,10 @@ The last insight in the numbered order is Vision. Its spectogram was found in th
 - Direction: North
 - Relic: Golden Raspberry
 
+![img.png](Resources/vision/vision-selenes-map.png)
+
+From Selene's map
+
 ## FOR SOF
 
 ![img.png](Resources/vision/img.png)
@@ -26,3 +30,11 @@ The last insight in the numbered order is Vision. Its spectogram was found in th
 ![img_6.png](Resources/vision/img_6.png)
 ![img_7.png](Resources/vision/img_7.png)
 ![img_8.png](Resources/vision/img_8.png)
+
+## Read More
+
+- [Uriel](./uriel)
+- [The Insights](./insights)
+- [Insight 1: Connection](./insight1-connection)
+- [Insight 2: Empathy](./insight2-empathy)
+- [Insight 3: Purpose](./insight3-purpose)

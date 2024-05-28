@@ -33,6 +33,11 @@ All the insights also contains a reference to the four elements: air, water, fir
 Additionally, [posts on instagram](./social-posts) indicate that there might 
 be a fifth element we need to identify.
 
+![img.png](insight-directions.png)
+
+Each insight is also linked to a specific region in [Youtopia](./youtopia), as indicated on 
+[Selene's map](./for-sof#YOUTOPIA_selenes_map.vis).
+
 The following four insights are the ones referred to throughout the ARG. 
 They are assigned numbers according to the folder structure for `FOR SOF`. 
 They make the most sense if read in the original order.
@@ -43,3 +48,16 @@ They make the most sense if read in the original order.
 4. [Vision - Earth](./insight4-vision.md)
 
 The fourth document ends with the conclusion that we need to apply the insights.
+
+## The Fifth Insight
+
+While there was speculation, the fifth insight first seems to be confirmed through Selene's map.
+
+![img.png](Resources/insights/fifth-insight.png)
+
+## Read More
+
+1. [Connection - Air](./insight1-connection.md)
+2. [Empathy - Water](./insight2-empathy.md)
+3. [Purpose - Fire](./insight3-purpose.md)
+4. [Vision - Earth](./insight4-vision.md)

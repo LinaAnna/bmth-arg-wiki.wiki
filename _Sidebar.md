@@ -33,11 +33,12 @@ Some of these articles don't exist yet, sadly!
   - [0016 Iara](./Iara)
   - [0017 Gabriel - Empathy - Water](./gabriel)
   - [0018 Vanth](./vanth)
-- [The Four Insights](./insights)
+- [The Insights](./insights)
   - [1. Connection](./insight1-connection)
   - [2. Empathy](./insight2-empathy)
   - [3. Purpose](./insight3-purpose)
   - [4. Vision](./insight4-vision)
+  - [5. ???](./insights#the-fifth-insight)
 - Music
   - [Post Human: Survival Horror](./ph-survival-horror)
   - [01. [ost] Dreamseeker](./song-dreamseeker)

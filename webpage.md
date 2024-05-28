@@ -87,6 +87,17 @@ This song makes M8 sad, as added in the 28/05/2024 update.
 
 7. MOLKO (has been removed)
 
+## Website Users
+
+The website users are all [characters](./characters) with their own dedicated pages.
+
+## Kodek
+
+![img.png](Resources/webpage/kodek.png)
+
+This dialogue is shown briefly before getting a message that we need to connect to the 
+internet first to use the messager app.
+
 ## Website backgrounds
 
 ![img.png](Resources/backgrounds/background-green-symbol.png)

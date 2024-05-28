@@ -108,7 +108,9 @@ which was found in reversed audio from [a bulleT w/my namE On](./song-abwmno).
 
 ## YOUTOPIA_selenes_map.vis
 
-Password protected.
+Password: clive
+
+![img.png](Resources/for-sof/selenesmap.png)
 
 ![Password screen for most files](Resources/for-sof/img_1.png)
 

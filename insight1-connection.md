@@ -14,8 +14,12 @@ Curse: ???
 Direction: East
 Relic: [Pan](./pan)'s Flute
 
+![img.png](Resources/connection/raphael-selenes-map.png)
+
+A region on [Selene's map](./for-sof#YOUTOPIA_selenes_map.vis)
+
 **Top 10 Statues That Cried Blood** also has a lyric video with inconsistent capitalization, 
-possibly indicating another code (might lead to [capslock doc](./capslock_doc.md). 
+possibly indicating another code (might lead to [capslock doc](./capslock_doc). 
 
 ## Document in FOR SOF
 
@@ -37,3 +41,12 @@ Password: `connection`
 The first insight was revealed to be connection on a 
 [Facebook post](https://www.facebook.com/photo/?fbid=979801893503451&set=pb.100044209477369.-2207520000)
 on the 26th of April 2024.
+
+## Read More
+
+- [Raphael](./raphael)
+- [Pan](./pan)
+- [The Insights](./insights)
+- [Insight 2: Empathy](./insight2-empathy)
+- [Insight 3: Purpose](./insight3-purpose)
+- [Insight 4: Vision](./insight4-vision)

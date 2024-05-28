@@ -1,7 +1,7 @@
 # Insight 2: Empathy
 *Seraphic Expression*
 
-Empathy is the second insight we gather from the spectograms.
+Empathy is the second insight we gather from the [spectrograms](./spectrograms).
 
 ![img_5.png](Resources/empathy/img_5.png)
 
@@ -9,11 +9,15 @@ Empathy is the second insight we gather from the spectograms.
 
 Song: **n/A**
 Element: Water
-Archangel: [Gabriel](./gabriel.md)
+Archangel: [Gabriel](./gabriel)
 Omen: [Miseria](./miseria)
 Curse: ???
 Direction: West
 Relic: Guardian Tears
+
+![img.png](Resources/empathy/empathy-selenes-map.png)
+
+A region on [Selene's map](./for-sof#YOUTOPIA_selenes_map.vis)
 
 ## Document in FOR SOF
 
@@ -31,5 +35,9 @@ Password: `empathy`
 
 ## Read More
 
-- [Gabriel](./gabriel.md)
+- [Gabriel](./gabriel)
 - [Miseria](./miseria)
+- [The Insights](./insights)
+- [Insight 1: Connection](./insight1-connection)
+- [Insight 3: Purpose](./insight3-purpose)
+- [Insight 4: Vision](./insight4-vision)

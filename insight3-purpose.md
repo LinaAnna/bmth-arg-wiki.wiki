@@ -26,3 +26,20 @@ Password: purpose
 ![img_2.png](Resources/purpose/img_2.png)
 ![img_3.png](Resources/purpose/img_3.png)
 ![img_4.png](Resources/purpose/img_4.png)
+
+## Speculation
+
+![Selene's map, with the prince of Death labelled](Resources/purpose/princeofdeath.png)
+
+The Prince of Death might be the curse of this Insight, according to 
+[Selene's map](./for-sof#YOUTOPIA_selenes_map.vis). However, following that logic 
+the Babylon would be both the curse and the omen of [Vision](./insight4-vision).
+
+## Read More
+
+- [Michael](./michael)
+- [Vanth](./vanth)
+- [The Insights](./insights)
+- [Insight 1: Connection](./insight1-connection)
+- [Insight 2: Empathy](./insight2-empathy)
+- [Insight 4: Vision](./insight4-vision)
