@@ -97,7 +97,7 @@ A document in the folder. The password screen used to be a placeholder,
 but was changed on the 27th of May to include a picture of the user we know 
 as [Strassman](./strassman).
 
-![img.png](img.png)
+![img.png](Resources/webpage/wrist_m8.png)
 
 The password to this file was found to be `karl strassman`, his full name, 
 which was found in reversed audio from [a bulleT w/my namE On](./song-abwmno).

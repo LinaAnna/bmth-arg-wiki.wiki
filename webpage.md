@@ -56,25 +56,36 @@ serial number we used to access the webpage.
 
 ## Website songs
 
-The website also includes a few songs and artwork.
+The website also includes a few songs and artwork. The name of the music player is Nocturne. 
+Since the 28/05/2024 update it is now possible to 💔 it, keeping the button red while being logged in.
 
 ![GLOBAL DESTRUCTION](Resources/songs/global_destruction.png)
+![Break ur neck!](Resources/webpage/global_destruction_m8.png)
+
 1. GLOBAL DESTRUCTION
 
 ![AY00000](Resources/songs/AY00000.png)
 2. AY00000
 
 ![Kool-Aid 8-bit](Resources/songs/kool8.png)
-3. KOOLAID(8-BIT)
+3. KOOLAID(8-BIT) (has been removed)
 
 ![dwt Devil](Resources/songs/06.png)
+![OOO HEAVY!](Resources/webpage/dwtdevil_m8.png)
 4. d.w.t. DEVIL
 
 ![WRIST](Resources/songs/WRIST_ARTWORK.png)
+![this one makes me sad!](Resources/webpage/wrist_m8.png)
+This song makes M8 sad, as added in the 28/05/2024 update.
+
 5. WRIST
 
 ![nmez](Resources/songs/04 nmez.png)
+![I like this!](Resources/webpage/nmez_m8.png)
+
 6. nmez!
+
+7. MOLKO (has been removed)
 
 ## Website backgrounds
 
