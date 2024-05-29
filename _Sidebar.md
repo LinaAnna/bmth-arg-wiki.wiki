@@ -3,12 +3,11 @@
 Some of these articles don't exist yet, sadly!
 
 - [Wiki Front Page](./Home)
-- [Puzzles]
+- Puzzles
   - [The webpage](./webpage)
   - [FOR SOF folder](./for-sof)
   - Wi-Fi password (unknown)
-- [Universe]
-  - [Youtopia](./youtopia)
+- [Youtopia](./youtopia)
   - [P.u.s.s-e](./pusse)
   - [NexGen Corporation](./nex-gen-corporation)
   - [Church of Genxsis](./church)
@@ -57,9 +56,8 @@ Some of these articles don't exist yet, sadly!
   - [14. [ost] puss-e](./song-pusse)
   - [15. DiE4u](./song-die4u)
   - [16. DIg It](./song-digit)
-  
-- Other sources
-  - [Other webpages](./other-webpages)
+- Other Sources
+  - [Other Webpages](./other-webpages)
   - [Social Media Posts](./social-posts)
   - [Genesis Storyline](./genesis-storyline)
   - [Spectrograms](./spectrograms)
