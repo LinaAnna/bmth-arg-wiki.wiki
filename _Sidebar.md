@@ -44,7 +44,7 @@ Some of these articles don't exist yet, sadly!
   - [01. [ost] Dreamseeker](./song-dreamseeker)
   - [02. YOUtopia](./song-youtopia)
   - [03. Kool-Aid](./song-koolaid)
-  - [04. Top 10 staTues tHat CriEd bloOd](./song-top10statues)
+  - [04. Top 10 staTues tHat CriEd bloOd](./song-top10)
   - [05. liMOusIne](./song-limousine)
   - [06. DArkSide](./song-darkside)
   - [07. a bulleT w/my namE On](./song-abwmno)
