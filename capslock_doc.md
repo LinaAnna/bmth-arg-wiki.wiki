@@ -88,3 +88,8 @@ The email ends with an ASCII art rendering of M8, which has been screencaptured 
 authentic artwork.
 
 ![img.png](Resources/m8/buffm8.png)
+
+## Read More
+
+- [M8](./m8)
+- [Selene](./selene)
