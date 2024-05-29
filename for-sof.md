@@ -131,6 +131,7 @@ to occupy a physical space in [Youtopia](./youtopia).
 
 ## R8/fulfilment_source[m0n0].doc
 
+![Password screen for the R8 file](Resources/for-sof/r8_pass.png)
 Password: `within`
 
 The password for this file was discovered in the audio for [](./song-top10)
