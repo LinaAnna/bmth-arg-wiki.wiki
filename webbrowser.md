@@ -9,9 +9,12 @@ The web browser is called Spyder. It seems that a Wi-Fi password is needed befor
 
 ## Current findings
 
-- You can type in the address bar.
 - Error code likely refers (partially) to [Top 10 Statues That Cried Blood](./song-top10statues.md)
-- Shares a name with a [seemingly unrelated development environment](https://www.spyder-ide.org/).
+- When the first URL changed, it lead to the password for the [DREADIT file](./dreadit) being unlocked.
+
+## Previous findings
+
+- Before the DREADIT file, you could type in the address bar. This did not lead to any clues.
 
 ## Read More
 
