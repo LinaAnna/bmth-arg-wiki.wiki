@@ -1,6 +1,13 @@
 # Top 10 staTues tHat CriEd bloOd (song)
 
-Song on the NexGen album.
+Song on the NexGen album. 
+
+## Clues
+
+- A clue was found to [Insight 1: Connection](./insight1-connection.md) in the 
+[spectrograms](./spectrograms)
+- A segment in one of the channels (mono instead of stereo) had a hidden message that lead to 
+the password for the [R8 file](./r8) being discovered.
 
 ## Lyrics
 
