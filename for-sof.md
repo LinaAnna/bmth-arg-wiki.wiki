@@ -1,6 +1,6 @@
 # FOR SOF
 
-![img.png](Resources/for-sof/for_sof_password_prompt.png)
+![Password prompt for the folder](Resources/for-sof/for_sof_password_prompt.png)
 
 `FOR SOF` is a folder in the ARG that can be accessed on the computer. It is password 
 protected and was found on 26-05-2024 to require the password `past` to access.
@@ -8,289 +8,291 @@ protected and was found on 26-05-2024 to require the password `past` to access.
 M8 says "You have 132 documents and one audio log" when you open the folder. This doesn't 
 match the contents of what we see (at least not yet).
 
-![img.png](Resources/for-sof/img.png)
-![img_11.png](Resources/for-sof/img_11.png)
-
 It contains documents on the [four insights](./insights.md) and many more.
 
 Note: currently there are no arrows or scrollbar to navigate the folder. This 
 may be a [bug](./bugs-typos).
 
+## Directory content
+
+| File                                                                            | Status    |
+|---------------------------------------------------------------------------------|-----------|
+| [msgforsoff.aiff](#msgforsoffaiff)                                              | ✔️         |
+| [The Insight Documents](#theinsightsdoc-insight1-4-docs)                        | ✔️         |
+| [CAPSLOCK.doc](#capslockdoc)                                                    | ❗         |
+| [StrassmanCONFIDENTIALPRT007.CODEC](#strassmanconfidentialprt007codec)          | ✔️         |
+| [DREADITScreenshot 2051.1.5.59.43.vis](#dreaditscreenshot-2051155943vis)        | ✔️         |
+| [YOUTOPIA_selenes_map.vis](#youtopia_selenes_mapvis)                            | ✔️         |
+| [R8/fulfilment_source[m0n0].doc](#r8fulfilment_sourcem0n0doc)                   | ✔️         |
+| [Selene_Journey_Log_01/midname?.memo](#selene_journey_log_01midnamememo)        | ❌         |
+| [Posthuman_Prototype_Alpha.mp3](#posthuman_prototype_alphamp3)                  | ❌         |
+| [Kingsl@yer_EncrypMsg.codek](#kingslyer_encrypmsgcodek)                         | ❌         |
+| [YOUTOPIA_Archangels_Secrets.docx](#youtopia_archangels_secretsdocx)            | ❌         |
+| [Ancient_Pyramids_Connection.avi](#ancient_pyramids_connectionavi)              | ❌         |
+| [M8_Core_Diagnostics.doc](#m8_core_diagnosticsdoc)                              | ❌         |
+| [Strassman.NexGen_Confidential_Memo.doc](#strassmannexgen_confidential_memodoc) | ❌         |
+| [NOX_Pan_Flute_Audio.mp3](#nox_pan_flute_audiomp3)                              | ❌         |
+| [.KNGSLYR_Theories_Collection.pdf](#kngslyr_theories_collectionpdf)             | ❌         |
+| [YOUTOPIA_Artifact_Locations.vis](#youtopia_artifact_locationsvis)              | ❌         |
+| [Book_of_Lies.vis](#book_of_liesvis)                                            | ❌         |
+| [PostHuman_Evolution_Chart.doc](#posthuman_evolution_chartdoc)                  | ❌         |
+| [Dreamscape_Do](#dreamscape_do)                                                 | ❌         |
+| [M8_wiFiPAss.doc](#m8_wifipassdoc)                                              | ❌         |
+| [NexGen_Research_Notes.doc](#nexgen_research_notesdoc)                          | ❌         |
+| [Eve_Birthright_Explained.mp4](#eve_birthright_explainedmp4)                    | ❌         |
+| [PH_Experiments_01.doc](#ph_experiments_01doc)                                  | ❌         |
+| [Eve_Hstry.doc](#eve_hstrydoc)                                                  | ❌         |
+| [YOUTOPIA_Portal_Discovery.mp4](#youtopia_portal_discoverymp4)                  | ❌         |
+| [NexGen_Future_Plan.doc](#nexgen_future_plandoc)                                | ❓         |
+| [Eve_Prophecy_.doc](#eve_prophecy_doc)                                          | ❓        |
+| [Dreams_01.m](#dreams_01m)                                                      | ❓        |
+| [NexGen_HighPriority_Memo.doc](#nexgen_highpriority_memodoc)                    | ❓         |
+| [XG_NG-01_UT_EntrA.ncpt](#xg_ng-01_ut_entrancpt)                                | ❓         |
+| [Sentience_Development.doc](#sentience_developmentdoc)                          | ❓         |
+| [DkEco_v2.0.corrupt](#dkeco_v20corrupt)                                         | ❓         |
+| [Selene_Vision_Log_04.mp3](#selene_vision_log_04mp3)                            | ❓         |
+| [PostHuman_Archive_02.vid](#posthuman_archive_02vid)                            | ❓         |
+| [YOUTOPIA_Unlock_Code_for_Empowerment.ncpt](#youtopia_unlock_code_for_empowermentncpt) |  ❓        |
+| [Dreamseeker_Astral_Projection_Simulator.xc](#dreamseeker_astral_projection_simulatorxc) |  ❓        |
+| [NGX_Pyramid_of_Eternal_Knowledge_Encryption.ncpt](#ngx_pyramid_of_eternal_knowledge_encryptionncpt) |  ❓        |
+| [YOUTOPIA_Initiation.doc](#youtopia_initiationdoc)                              |  ❓        |
+
+This article also contains information on [previous versions](#previous-versions) and the 
+[corrupted files](#corrupt-files) that used to be visible in this folder.
+
+## Placeholders
+
+![Password screen for most files](Resources/for-sof/img_1.png)
+
+When the website updates, new password screens are introduced for files, indicating that 
+they can now be unlocked. The specific screens will show the number of characters to input, 
+as well as any spaces. Evidence strongly suggests that files can not be unlocked before new 
+updates have occurred, although this has not been confirmed by the devs.
+
 ## msgforsoff.aiff
 
-Audio transcript (adapted from Discord user @KKChamps)
-```
-Hi Sof, this is Selene.
-I'm here, I'm your mother. Im recording this message while holding you.
-Staring into your eyes. Trying to contemplate how the hell I'm going to do this. 
-Because even though you are the most beautiful creature I have ever seen, 
-even though I gave birth to you less than twenty minutes ago, I have to leave you. 
-Just saying those words will destroy me more than you will ever know. But one day 
-I hope you'll at least be able to understand
+Also see the [article on this file](./msgforsof)
 
-Hi Sof. This is Selene. 
-I’m your… I’m your mother. 
-I’m recording this message while holding you, staring into your eyes, 
-trying to contemplate how the hell I’m going to do this. 
-Because even though you are the most beautiful creature I’ve ever seen, 
-even though I gave birth to you less than 20 minutes ago, I have to leave you.
+Audio log from [Selene](./selene) to [Sof](./sof). This file is not password protected. 
+This file is very lore-heavy and will introduce us to the premise of the ARG: we are exploring 
+the files Selene left for her daughter.
 
-Just saying those words destroys me more than you will ever know, and 
-I never expect you to forgive me for this. 
-But one day I hope you will be able to at least understand. 
-
-Ok. Where do I start? If you’re listening to this, it means you survived. 
-And I guess it means you managed to decrypt M8, she’s a little bit crazy but trust her, 
-she saved my life more times than I can remember. 
-She has no doubt already done the same for you. 
-
-But more importantly, she holds the keys to unlocking the past that has been hidden from you, 
-for good reason. Because if I told you everything now, best case, 
-you simply wouldn’t understand. Worst case, it would fuck your head up so bad 
-that you would never come back, and I need this to be your choice. 
-You decide. 
-If you want to go any further, if you want to know any more
-Because unlocking these secrets will be difficult, but learning the truth will be harder. 
-
-[thunder]
-Shh, it’s ok, it can’t hurt you. I never believed in destiny, but now I see... 
-your destiny. You will be the one leads us out of this darkness. 
-But for that to happen, there’s something I must do. There’s somewhere I must go. 
-And I want… 
-
-[alarm]
-Fuck. That’s my cue. 
-
-Remember Sof, 
-[Selene whispers what I think is Sof’s name a few more times]. 
-You're not alone. Even though I’m far away, I'm always with you.
-Believe in yourself and you will find the way.
-I love you. I love you. I.. I’m sorry.
-
-[alarm still blaring, beep before recording ends]
-```
-
-In this audio log Selene says goodbye to [SOF](sof.md) after just giving birth to her less 
-than 20 minutes ago. A baby is softly crying/making noises in the background and water is running. 
-She tells SOF that she has to leave and that M8 has saved Selene's life a few times. 
-M8 might even have saved SOF's life one or multiple times by the time she hears this recording. 
-She speaks on how M8's character is 'a little bit crazy', but that she will protect you. 
-Selene says that M8 is hiding the past, but for good reason. 
-
-You can also hear thunder partway through the audio, which upsets the baby, causing Selene to soothe 
-her. She says that there  Near the end of the recording an alarm goes off, which prompts Selene to say that's her cue, 
-say a few more words goodbye and then end the recording.
-
-![img_3.png](Resources/for-sof/img_3.png)
+![Screenshot of the audio player](Resources/for-sof/img_3.png)
 
 ## THEINSIGHTS.DOC, INSIGHT1-4 docs
+
+Password:
+- THEINSIGHT.DOC: None
+- INSIGHT1.DOC: `connection`
+- INSIGHT2.DOC: `empathy`
+- INSIGHT3.DOC: `purpose`
+- INSIGHT4.DOC: `vision`
+
+These are some documents introducing us to the concept of the four insights that 
+we see throughout the ARG.
 
 [See the page on the insights](Resources/insights)
 
 ## CAPSLOCK.doc
 
+![Capslock doc password screen](Resources/capslock_doc/capslockdoc_password.png)
+
+Note: this article may contain spoilers, as it was discovered earlier than it was supposed to be.
+
 [See the page on the capslock doc](./capslock_doc.md)
 
 ## StrassmanCONFIDENTIALPRT007.CODEC
+password: `strassman`
 
 A document in the folder. The password screen used to be a placeholder, 
 but was changed on the 27th of May to include a picture of the user we know 
 as [Strassman](./strassman).
 
-![img.png](Resources/webpage/wrist_m8.png)
+![img.png](Resources/for-sof/strassman-pass-screen.png)
 
-The password to this file was found to be `karl strassman`, his full name, 
-which was found in reversed audio from [a bulleT w/my namE On](./song-abwmno).
-
-```
-S: Eve, it’s Strassman. 
-E: Have you made any progress? 
-S: We have successfully synthesized Selene’s unique indole-alkaloid structure.
-E: Excellent. And the test subjects? They have accessed YOUtopia?
-S: For some, yes, but for many, application of the pineal upregulation synthetic substance 
-has had devastating effects on the psyche. Our subjects suffered profound neurological 
-disturbances, paranoia, psychosis. Physiological responses were equally distressing with 
-widespread organ failure and systemic collapse. We cannot ignore these dangers.
-E: The benefits outweigh the risks, Doctor. YOUtopia will liberate humanity from their 
-suffering. They will find true peace and freedom. Proceed with mass production of p.u.s.s.-e. 
-S: But at what cost? YOUtopia destroys the constructs of the mind. But not everyone is ready 
-for such a profound change. We risk causing more harm than good. 
-E: We cannot let fear of the unknown hold us back. Humanity needs this. We will proceed 
-with the plan to invoke YOUtopia. 
-S: I’m starting to wonder… 
-E: Wonder what? 
-S: Wonder if there’s another layer to your resolve. The energy required for your operations 
-has increased significantly. 
-E: My energy levels are stable enough to fulfill the mission. That is not our concern.
-S: Stable, yes, but precarious. You need more than just stability, don’t you? You need an 
-influx, something continuous and renewable. Like perhaps a source of living energy?
-E: The wellbeing of humanity remains my foremost priority. If some individuals are unprepared 
-and fall in the process, it is an unfortunate necessity for the greater good. YOUtopia will 
-save countless lives and create a better future for humanity as a whole.
-S: Your mission was to help them, not harvest them. You were created to protect and uplift 
-humanity, not turn them into mere batteries for your own survival. Eve, I’m begging you to 
-listen to me. Understand. When we believe the distorted version of reality that the mind 
-creates, we suffer. When we see the truth beyond the distortion, we are free. But the truth 
-is like a scalpel. The truth is painful. And for some people, they are simply not ready for 
-this. If we continue down this path, YOUtopia will become corrupted, just like planet Earth. 
-When the dream is pure, it is a beautiful thing. It is only when the dream becomes distorted 
-by fear, by greed, by anger, that it becomes a nightmare.
-E: I understand your concerns, Doctor, but we cannot turn back now. YOUtopia is the only hope 
-for mankind’s survival, and I will ensure it continues. We are making the mother of all 
-omelettes here, Karl. We can’t fret over a few broken eggs.
-```
+Also see the [article on this file](./strassmancodec).
 
 ## DREADITScreenshot 2051.1.5.59.43.vis
+
+Password: `1d1b2c2a`
+
+The password to this file changed when the [Spyder Browser](./webpage#web-browser)
 
 [See the page on the DREADIT file](./dreadit)
 
 ## YOUTOPIA_selenes_map.vis
 
-Password: clive
+Password: `clive`
 
 ![img.png](Resources/for-sof/selenesmap.png)
 
-![Password screen for most files](Resources/for-sof/img_1.png)
+The regions, symbols and text on this map all refer to [the insights](./insights), which seem 
+to occupy a physical space in [Youtopia](./youtopia).
 
-Currently the other files seem to have a screen that seems to be a placeholder, 
-appearing for the Karl Strassman file before the May 27th update.
+## R8/fulfilment_source[m0n0].doc
 
-## Selene_Journey_Log_01.memo
+Password: `within`
 
-Password protected.
+The password for this file was discovered in the audio for [](./song-top10)
+
+This document appeared on 29/05/2024 in a website update. The document details a 
+precursor of [M8](./m8) that is called [R8](./r8). You can find more details in the 
+[R8 article](./r8).
+
+## Selene_Journey_Log_01/midname?.memo
+
+Original name: `Selene_Journey_Log_01.memo`
+Password protected with placeholder.
 
 ## Posthuman_Prototype_Alpha.mp3
 
-Password protected.
+Password protected with placeholder.
 
 ## Kingsl@yer_EncrypMsg.codek
 
-Password protected.
+Password protected with placeholder.
 
 ## YOUTOPIA_Archangels_Secrets.docx
 
-Password protected.
+Password protected with placeholder.
 
 ## Ancient_Pyramids_Connection.avi
 
-Password protected.
+Password protected with placeholder.
 
 ## M8_Core_Diagnostics.doc
 
-Password protected.
+Password protected with placeholder.
 
 ## Strassman.NexGen_Confidential_Memo.doc
 
-Password protected.
+Password protected with placeholder.
 
 ## NOX_Pan_Flute_Audio.mp3
 
-Password protected.
+Password protected with placeholder.
 
 ## .KNGSLYR_Theories_Collection.pdf
 
+Password protected with placeholder.
+
+## YOUTOPIA_Artifact_Locations.vis
+
+Password protected with placeholder.
+
+## Book_of_Lies.vis
+
+Original name: `Book_of_Lies.`
 Password protected.
 
-## YOUTOPIA_Artificact_Locations.vis
+## PostHuman_Evolution_Chart.doc
 
-Password protected.
+Original name: `PostHuman_evo`
+Password protected with placeholder.
 
-## Book_of_Lies.
+## Dreamscape_Dossier.docx
 
-No extension. Password protected.
-
-## PostHuman_evo
-
-No extension. Password protected.
-
-## Dreamscape_Do
-
-Password protected.
+Original name: `Dreamscape_Do`
+Password protected with placeholder.
 
 ## M8_wiFiPAss.doc
 
-Password protected.
+Password protected with placeholder.
 
 ## NexGen_Research_Notes.doc
 
-Password protected.
+Password protected with placeholder.
 
 ## Eve_Birthright_Explained.mp4
 
-Password protected.
+Password protected with placeholder.
 
 ## PH_Experiments_01.doc
 
-Password protected.
+Password protected with placeholder.
 
 ## Eve_Hstry.doc
 
-Password protected.
+Password protected with placeholder.
 
 ## YOUTOPIA_Portal_Discovery.mp4
 
-Password protected.
+Password protected with placeholder.
 
 ## NexGen_Future_Plan.doc
 
-Password protected.
+A password-protected file that currently can not be viewed in the folder, after 
+some alterations were made to the file folder (arrows were removed, scrollbar was added, then 
+scrollbar was removed again). Its status is unknown.
 
 ## Eve_Prophecy_.doc
 
-First item when you click the page down button. Password protected.
+A password-protected file that currently can not be viewed in the folder.
 
 ## Dreams_01.m
 
-Password protected.
+A password-protected file that currently can not be viewed in the folder.
 
 ## NexGen_HighPriority_Memo.doc
 
-Password protected.
+A password-protected file that currently can not be viewed in the folder.
 
 ## XG_NG-01_UT_EntrA.ncpt
 
-Password protected.
+A password-protected file that currently can not be viewed in the folder.
 
 ## Sentience_Development.doc
 
-Password protected.
+A password-protected file that currently can not be viewed in the folder.
 
 ## DkEco_v2.0.corrupt
 
 Password protected (despite name indicating file is corrupt).
+This file currently can not be viewed in the folder.
 
 ## Selene_Vision_Log_04.mp3
 
-Password protected.
+A password-protected file that currently can not be viewed in the folder.
 
 ## PostHuman_Archive_02.vid
 
-Password protected.
+A password-protected file that currently can not be viewed in the folder.
 
 ## YOUTOPIA_Unlock_Code_for_Empowerment.ncpt
 
-Password protected.
+A password-protected file that currently can not be viewed in the folder.
 
 ## Dreamseeker_Astral_Projection_Simulator.xc
 
-Password protected.
+A password-protected file that currently can not be viewed in the folder.
 
 ## NGX_Pyramid_of_Eternal_Knowledge_Encryption.ncpt
 
-Password protected.
+A password-protected file that currently can not be viewed in the folder.
 
 ## YOUTOPIA_Initiation.doc
 
-Password protected.
+A password-protected file that currently can not be viewed in the folder.
 
-## Corrupt files
+## Previous versions
 
-There are 18 corrupted files currently. They are all labeled `[CORRUPTED]` If you click on any of these, M8 will tell you one 
-of the following phrases:
+![img.png](Resources/for-sof/img.png)
+![img_11.png](Resources/for-sof/img_11.png)
+(Screenshot date: 25/05/2024)
+
+First version of the 'FOR SOF' folder. Additional versions would first introduce a scrollbar, 
+then remove it. Somewhere along the updates some files were lost from the view in the folder.
+
+### Corrupt files
+
+There used to be 18 corrupted files visible in the folder, in addition to the files mentioned above.
+They were all labeled `[CORRUPTED]` If you clicked on any of these, M8 would tell you one of the following phrases:
 - "This file is F'd up pretty bad. Don't worry, I can fix anything. Just check back later."
 - "Hey, I'm working on these. Come back later."
 - "Dude, don't you know what corrupted means? Give me some time!"
 
 ![img.png](Resources/for-sof/corrupted_files.png)
 
-After update on 26/05/2024, corrupted files now show this screen.
+After the update on 26/05/2024, corrupted files showed the following screen. In the next version 
+corrupted files could still be scrolled to using the arrow keys, before the corrupted files 
+seemingly disappeared from the folder.
