@@ -1,14 +1,19 @@
 # DREADITScreenshot 2051.1.5.59.43.vis
 
-Password: 1d1b2c2a
+Password: `1d1b2c2a`
 
-This file seems to be a forum post.
+![](Resources/dreadit/dreadit_pass.png)
+
+This file seems to be a forum post and first appeared in a website update on 28/05/2024. 
+The password was discovered in the URL that appeared in [the Spyder web browser](./webbrowser).
 
 ## Screenshots
 
-![](./dreadit-file.png)
-![img_1.png](Resources/webpage/global_destruction_m8.png)
-![img_2.png](img_2.png)
+![](Resources/dreadit/dreadit1.png)
+![](Resources/dreadit/dreadit2.png)
+![](Resources/dreadit/dreadit3.png)
+
+## Transcript
 
 ```
 LONG_AGO_ENGINE_ARCHIVE_CAPTURE (MARCH_26_2052): DREADIT.NXGN/ 
