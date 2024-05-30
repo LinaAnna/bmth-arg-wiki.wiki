@@ -85,7 +85,9 @@ This song makes M8 sad, as added in the 28/05/2024 update.
 
 6. nmez!
 
-7. MOLKO (has been removed)
+[MOLKO screenshot](Resources/webpage/molko.jpg)
+
+7. MOLKO (has been removed before 25-05-2024).
 
 ## Spyder
 
