@@ -7,21 +7,29 @@ on the Horizon merch website.
 ![img.png](Resources/sof/nex_gen_sof_shirt.png)
 ![img_1.png](Resources/sof/nex_gen_sof_backpack.png)
 
-While she originated from earth, as stated by M8, she does not currently seem to reside there.
+It seems that the bear pictured with her is called VEX from the Horizon merch listings.
+
+While she originated from earth, as stated by [M8](./m8), she does not currently seem to reside there.
 
 *"I can also chat with our home planet; Earth. Realtime data transfer straight to the all powerful and all glorious EVE! 
 She's the big boss. The head honcho. The one pulling the strings! Anything we find, Eve knows about it instantly. 
 So, no pressure."*
-- M8 when prompted with "Who are u?"
+- [M8](./m8) when prompted with "Who are u?"
 
 ## Accessing M8
 
-Access was gained to Multidimensional Navigator 8 (M8) through a QR code 
+Access was gained to [Multidimensional Navigator 8](./m8) (M8) through a QR code 
 
 ## FOR SOF
 
-`FOR SOF` was a puzzle in the ARG that was solved shortly after its inception. This refers to a folder on the 
+[`FOR SOF`](./for-sof) was a puzzle in the ARG that was solved shortly after its inception. This refers to a folder on the 
 computer of the [webpage](./webpage), which can be opened using the password `past`.
+
+## Art
+
+![Sof by vinne.art on Instagram](Resources/sof/sof_art.jpg)
+
+More original artwork from `@vinne.art`.
 
 ## Speculation
 
@@ -30,3 +38,10 @@ seems to show her with her third eye sewn shut. While the timeline is generally 
 linear (i.e. PH1 comes before PH2 in the timeline), there is still some discussion around the timeline.
 
 ![img.png](Resources/sof/img.png)
+
+## Read More
+
+- [Characters](./characters)
+- [M8](./m8)
+- [Selene](./selene)
+- [E.V.E](./eve)

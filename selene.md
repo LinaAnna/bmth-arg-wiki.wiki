@@ -13,6 +13,10 @@ the alarm is 'her cue'. She indicates that [M8](./m8) has been with her for some
 time and has saved her life countless times, even highlighting the fact M8 may have 
 done the same for Sof by now.
 
+![img.png](Resources/selene/subject-selene.png)
+
+Top right corner of the log-in page displays `SUBJECT: SELENE`.
+
 ## Selene & the capslock doc
 
 Selene also has a connection to the [capslock doc](./capslock_doc.md), which 
