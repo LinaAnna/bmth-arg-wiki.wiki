@@ -24,7 +24,7 @@ The following section highlights some (seemingly) ARG-related
 social media screenshots from Bring Me The Horizon's official channels. Note that some posts may not be included 
 at the time of writing. The timeline goes from most to least recent.
 
-## May 27th 2024
+### May 27th 2024
 
 [Bring Me The Horizon - 01BMTHS7-TooMuchMelody](https://www.youtube.com/watch?v=QBouIfEIChU)
 is released on YouTube, with the introduction containing some information that shows 
@@ -102,7 +102,7 @@ The following post also appeared on [Facebook](https://www.facebook.com/photo/?f
 interestingly containing lyrics from [sTraNgeRs](./song-strangers.md) and Parasite Eve  
 from Post Human: Survival Horror.
 
-## April 24th 2024
+### April 24th 2024
 
 ![First slide of post](Resources/socials/insta_24_04_1.png)
 
@@ -120,7 +120,7 @@ This same post contains a compass that may relate to [the four insights](./insig
 
 BMTH post this on Instagram with the band members, @jontiwild and @jacobharrycarter tagged.
 
-## April 22th 2024
+### April 22th 2024
 
 ![Longsleeve T-shirt merch photo.png](Resources/socials/insta_22_04.png)
 
@@ -129,19 +129,19 @@ BMTH post this on Instagram with the band members, @jontiwild and @jacobharrycar
 A post is made including merch where the names of the [Archangels](./characters#the-archangels) 
 can be spotted on slide 7.
 
-## April 21st 2024
+### April 21st 2024
 
 [Post on Instagram](https://www.instagram.com/p/C6BjP-Hipa_/?img_index=7) with the 
 caption 𝘿𝙧𝙚𝙖𝙢𝙨𝙚𝙚𝙠𝙚𝙧! [𝙢𝙚𝙡𝙗𝙤𝙪𝙧𝙣𝙚]. Seems to contain mostly concert footage.
 
-## April 20th 2024
+### April 20th 2024
 
 ![img_1.png](Resources/socials/instagram_type-nx_x33.png)
 
 A photo with the recurring number 33 was posted, including tags for the band members, 
 @jontiwild and @jacobharrycarter tagged.
 
-## April 16th 2024 - Night of Pan
+### April 16th 2024 - Night of Pan
 
 ![Night of Pan post](Resources/socials/nightofpan1.png)
 ![Night of Pan post](Resources/socials/nightofpan2.png)
@@ -151,3 +151,6 @@ Location: Qudos Bank Arena
 "Night of Pan" likely refers to the character [Pan](./pan), who is the omen 
 of the [Connection insight](./insight1-connection.md).
 
+## Read More
+
+- [Downloadfest](./downloadfest)
