@@ -1,12 +1,24 @@
 # Other webpages
 
-A few other pages have been relevant to the investigation. 
+A few other pages have been relevant to the investigation, mostly 
+including [social media pages](./social-posts).
 
-![Cypher to decode symbols.png](Resources/other-webpages/cypher.png)
+## Downloadfest
 
-A cypher found on a different BMTH experience webpage was re-used in the ARG, as evidenced 
-by the use of these symbol in different promotional posts.
+![Cypher](Resources/downloadfest/cypher.png)
 
-![Bring Me The Horizon in the cypher symbols.png](Resources/other-webpages/bmth_cypher.png)
+A cypher found on a Downloadfest webpage was re-used in the ARG, as evidenced 
+by the use of these symbol in different promotional posts. Also see the 
+page on [downloadfest](./downloadfest).
 
-Symbols found on promotional posts, they translate to "Bring Me The Horizon".
+## Dungeoncrawl33r.com
+
+![Secrets to be found (about me page)](Unused resources/dungeoncrawler_secretstobefound.jpg)
+
+This site seems to be relevant to the lore of the ARG (source needed) and 
+states that it contains secrets.
+
+## Read More
+
+- [Webpage](./webpage)
+- [Social posts](./social-posts)

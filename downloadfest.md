@@ -12,7 +12,10 @@ contains a cypher.
 ![cypher.png](Resources/downloadfest/cypher.png)
 
 The cypher can be obtained by clicking the symbol in the upper right corner. 
-It is sometimes used to spell out "BRING ME THE HORIZON" or "NEX GEN" on 
+
+![Bring Me The Horizon in the cypher symbols.png](Resources/other-webpages/bmth_cypher.png)
+
+It is sometimes used to spell out "BRING ME THE HORIZON" (pictured above) or "NEX GEN" on 
 current [promotional material](./socials).
 
 ## Downloadfest on Social Media
