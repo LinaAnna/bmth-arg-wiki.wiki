@@ -22,7 +22,7 @@ The scaRs have goT too deep
 And no amount of loVe couLd Set yoU fRee
 The fIght’s INSIDe I’ll take myself to hell and bacK
 TonIgHt we go to WaR
-Unicursal Hexagram Symbol
+(Unicursal Hexagram Symbol)
 Someone put A guN StrAight to our hearTs And paiNt tHe waLLs WiTh our loVe
 There’s A worLd of hurt In uS and maybe oNce we spill our guts We can stITcH ourselvEs baCk up
 YeAh I’m startiNg to reAliSe
@@ -32,14 +32,14 @@ The scarS hAve goT too deEP
 And no amoUNt of lOve couLd SeT yoU FRee
 The figHt’s insiDe I’ll taKe myseLf to hell and bAck
 TonighT we go To war
-Church of Genxsis Symbol
+(Church of Genxsis Symbol)
 Cos i kNow That yoU’rE loW
 But once yoU hit tHe boTTom at leaSt therE’s nowheRe to gO buT up
 Yeah i knoW ThAt you’rE LOw
 But once you hiT tHe bOttom At leaSt therE’s nowheRe to gO buT up
-Church of Genxsis Symbol
+(Church of Genxsis Symbol)
 YEAh The hardesT thiNg yoU’ll ever know
-Mario Unicursal Hexagram Coin
+(Unicursal Hexagram Coin)
 Is tHere’S no love lIKe yOur oWN
 No theRe’s no lovE liKE yoUr own
 No one’s gonnA comE And ReSCuE me
