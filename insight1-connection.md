@@ -6,13 +6,14 @@ to the documents in the 'FOR SOF' folder.
 
 ## Associations
  
-Song: **Top 10 Statues That Cried Blood**
+Song: **[Top 10 staTues tHat CriEd bloOd](./song-top10)**
 Element: Air
 Archangel: [Raphael](./raphael)
 Omen: [Pan](./pan)
 Curse: ???
 Direction: East
 Relic: [Pan](./pan)'s Flute
+Symbol: triangle with line through the middle horizontally
 
 ![img.png](Resources/connection/raphael-selenes-map.png)
 
@@ -34,7 +35,7 @@ Password: `connection`
 ![img_5.png](Resources/connection/connection7.png)
 ![img_6.png](Resources/connection/connection8.png)
 
-## Mention in Facebook post
+## Mentions on social media
 
 ![img_2.png](Resources/connection/horizon-merch-connection1.png)
 
@@ -42,6 +43,8 @@ The first insight was revealed to be connection on a
 [Facebook post](https://www.facebook.com/photo/?fbid=979801893503451&set=pb.100044209477369.-2207520000)
 on the 26th of April 2024.
 
+![img.png](Resources/connection/insight1-connection-story.png)
+An instagram story revealing connection to be the first insight ~6 weeks before album launch.
 ## Read More
 
 - [Raphael](./raphael)

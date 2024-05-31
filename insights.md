@@ -12,10 +12,10 @@ Around 3:48 in the song, the message is hidden.
 ## Insight Spectograms
 
 The following songs also contain hidden images related to the insights:
-- Top 10 Statues That Cried Blood (Connection)
-- n/A (Empathy)
-- puss-e (Purpose)
-- DIg It (Vision)
+- [Top 10 staTues tHat CriEd bloOd](./song-top10) (Connection)
+- [n/A](./song-na) (Empathy)
+- [puss-e](./song-pusse) (Purpose)
+- [DIg It](./song-digit) (Vision)
 
 Please explore their articles for more details.
 
@@ -54,10 +54,20 @@ The fourth document ends with the conclusion that we need to apply the insights.
 While there was speculation, the fifth insight first seems to be confirmed through Selene's map.
 
 ![img.png](Resources/insights/fifth-insight.png)
+![img.png](Resources/insights/insta_las_vegas_story_fifth element.png)
+
+Reference on Bring Me The Horizon's
 
 ## Read More
 
+The four insights:
 1. [Connection - Air](./insight1-connection.md)
 2. [Empathy - Water](./insight2-empathy.md)
 3. [Purpose - Fire](./insight3-purpose.md)
 4. [Vision - Earth](./insight4-vision.md)
+
+The archangels:
+- [Raphael](./raphael)
+- [Gabriel](./gabriel)
+- [Michael](./michael)
+- [Uriel](./uriel)
