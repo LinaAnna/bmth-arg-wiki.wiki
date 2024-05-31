@@ -13,7 +13,7 @@ page on [downloadfest](./downloadfest).
 
 ## Dungeoncrawl33r.com
 
-![Secrets to be found (about me page)](Unused resources/dungeoncrawler_secretstobefound.jpg)
+![Secrets to be found (about me page)](Resources/other-webpages/dungeoncrawler_secretstobefound.jpg)
 
 This site seems to be relevant to the lore of the ARG (source needed) and 
 states that it contains secrets.
