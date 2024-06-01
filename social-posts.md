@@ -110,7 +110,7 @@ from Post Human: Survival Horror.
 
 ![img_1.png](Resources/socials/insta_24_04_04.png)
 
-*"Before the flames the pentagram, within the flames the six rayed star"* can be made out in the bottom text.
+*"About me flames the pentagram, within the flames the six rayed star"* can be made out in the bottom text.
 
 ![img_2.png](Resources/socials/24_04_08.png)
 

@@ -31,6 +31,7 @@ current [promotional material](./socials).
 
 ![](Resources/downloadfest/insta_downloadfest_dancers.jpg)
 ![](Resources/downloadfest/insta_downloadfest_dancer_picture.jpg)
+![](Resources/downloadfest/eve_art_downloadfest.jpg)
 
 ![](Resources/downloadfest/insta_downloadfest_genesisstoryline.jpg)
 

@@ -47,6 +47,9 @@ They make the most sense if read in the original order.
 3. [Purpose - Fire](./insight3-purpose.md)
 4. [Vision - Earth](./insight4-vision.md)
 
+![img.png](Resources/insights/symbolism_elements.png)
+The ARG follows symbolism from real life around the four classical elements.
+
 The fourth document ends with the conclusion that we need to apply the insights.
 
 ## The Fifth Insight
@@ -56,7 +59,10 @@ While there was speculation, the fifth insight first seems to be confirmed throu
 ![img.png](Resources/insights/fifth-insight.png)
 ![img.png](Resources/insights/insta_las_vegas_story_fifth element.png)
 
-Reference on Bring Me The Horizon's
+Reference on Bring Me The Horizon's Instagram story.
+
+The pentagram that often occurs in the ARG also represents five elements, being: 
+water, earth, fire, air and **spirit**.
 
 ## Read More
 
@@ -66,7 +72,7 @@ The four insights:
 3. [Purpose - Fire](./insight3-purpose.md)
 4. [Vision - Earth](./insight4-vision.md)
 
-The archangels:
+[The archangels](./archangels):
 - [Raphael](./raphael)
 - [Gabriel](./gabriel)
 - [Michael](./michael)

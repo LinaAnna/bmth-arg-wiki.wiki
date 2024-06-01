@@ -1,4 +1,4 @@
-# EVE
+# EVE/E.V.E
 
 ![Eve.png](Resources/eve/eve.png)
 
@@ -7,6 +7,11 @@ EVE is user 0000 in the system and the 'big boss', as M8 calls her.
 ![img_1.png](Resources/eve/eve_boss.png)
 
 It is implied that EVE is on earth, while we are not. 
+
+## Abbreviations
+
+- E.V.E (Evolutionary Virtual Experiment) 
+- E.V.E/L (Extremely Violent Ersatz Lifeform)
 
 ## Motivations
 

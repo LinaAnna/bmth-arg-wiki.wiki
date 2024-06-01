@@ -5,6 +5,10 @@ it with the following link.
 
 `https://www.multidimensionalnavigator8.help/index-desktop.html`
 
+![An overview of the webpage](Resources/webpage/webpage-overview.png)
+
+The dashboard upon login, after the [weather module](#weather-module) was changed.
+
 ## Password
 
 Password: 93934521
@@ -25,6 +29,40 @@ The QR code for the website was found at the end of the [spectrogram](./spectrog
 The web page leads us to what looks like a personal computer. Here we can find some music, 
 some avatars corresponding to different characters and more. We have a folder on our computer [FOR SOF](./for-sof.md), 
 which will be the next step to unlocking the mysteries of Youtopia.
+
+### Access card
+
+![](Resources/webpage/access-card2.png)
+
+This access card seems to indicate who we are accessing the [Multidimensional Navigator 8](./m8) 
+as.
+
+The content seems to read as following:
+```
+ACCESS CARD MS: M8 [illegible]-OK!
+
+NEX GEN presents [Dreamseeker variant] 2024 OST + A POST HUMAN STUDY (phase II)
+
+PATIENT 00029
+
+ACCESS LVL 2
+
+PH2222 0036
+
+Nex Gen (93)
+
+NG (symbol) MB (symbol) P.u.s.s-e (symbol)
+```
+
+The text below mentions something about two doses of [p.u.s.s.-e](./pusse) a day and 
+going 'deeper'.
+
+### Youtopia Stability Meter
+
+![Stability meter for Youtopia](Resources/webpage/youtopia_stability.png)
+
+The stability meter seems to fluctuate slightly while you are visiting the page, not 
+changing all too much as of 31/05/2024.
 
 ### Weather Module
 

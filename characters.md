@@ -3,6 +3,12 @@
 The following page contains a categorization and short summary of all users in the system, as well as any other 
 significant characters in this ARG.
 
+## E.V.E (L)
+
+[E.V.E](./eve) (Evolutionary Virtual Experiment), an AI supercomputer with questionable 
+intentions for humanity. She is user 0000 in the system, where she seems to be labeled 
+as just 'EVE'. This makes her the first user in the system.
+
 ## Sof
 
 [Sof](./sof) is the daughter of Selene and the girl on the NexGen album cover. She has no user in the 
@@ -22,7 +28,7 @@ in the system.
 
 ## The Archangels
 
-The archangels and their [insights](./insights)
+[The archangels](./archangels) and their [insights](./insights)
 
 - [Raphael - Connection](./raphael)
 - [Gabriel - Empathy](./gabriel)
@@ -40,10 +46,11 @@ The following characters are omens of the [insights](./insights):
 - [Miseria - Empathy](./miseria)
 - [Vanth: Princess of Darkness - Purpose](./vanth)
 
-Uriel's insight is Vision, which has the omen 'the Babylon'. It is unknown whether this refers 
-to a character.
+Uriel's insight is [Vision](./insight4-vision), which has the omen 'the Babylon'. 
+It is unknown whether this refers to a character, or the real life Babalon.
 
-Pan's user number is 0009, Miseria's is 0010 and Vanth's is 0018.
+Pan's user number is 0009, Miseria's is 0010 and Vanth's is 0018. Pan might also 
+play a role in [Night of Pan](./night-of-pan) ritual.
 
 ## Strassman
 
@@ -51,7 +58,7 @@ A doctor working with [Eve](./eve). He is user 0014.
 
 ![img.png](Resources/strassman/strassman.png)
 
-## The band members
+## The Band Members
 
 ![Band member tags on NexGen post](Resources/socials/band_member_tags.png)
 In the NexGen we can see that the band members are all tagged.
@@ -67,3 +74,10 @@ The following characters correspond to the members:
 - [Pickles - Mat Nicholls](./pickles)
 
 Sykes/Syko is 0005, Kean/Vegan is 0001, Malia/Madman is 0010 and Nicholls/Pickles is 0012.
+
+## Read More
+
+- [The archangels](./archangels)
+- [Sof](./sof)
+- [Selene](./selene)
+- [E.V.E](./eve)
