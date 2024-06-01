@@ -10,9 +10,6 @@ match the contents of what we see (at least not yet).
 
 It contains documents on the [four insights](./insights.md) and many more.
 
-Note: currently there are no arrows or scrollbar to navigate the folder. This 
-may be a [bug](./bugs-typos).
-
 ## Directory content
 
 | File                                                                            | Status    |
@@ -43,22 +40,22 @@ may be a [bug](./bugs-typos).
 | [PH_Experiments_01.doc](#ph_experiments_01doc)                                  | ❌         |
 | [Eve_Hstry.doc](#eve_hstrydoc)                                                  | ❌         |
 | [YOUTOPIA_Portal_Discovery.mp4](#youtopia_portal_discoverymp4)                  | ❌         |
-| [NexGen_Future_Plan.doc](#nexgen_future_plandoc)                                | ❓         |
-| [Eve_Prophecy_.doc](#eve_prophecy_doc)                                          | ❓        |
-| [Dreams_01.m](#dreams_01m)                                                      | ❓        |
-| [NexGen_HighPriority_Memo.doc](#nexgen_highpriority_memodoc)                    | ❓         |
-| [XG_NG-01_UT_EntrA.ncpt](#xg_ng-01_ut_entrancpt)                                | ❓         |
-| [Sentience_Development.doc](#sentience_developmentdoc)                          | ❓         |
-| [DkEco_v2.0.corrupt](#dkeco_v20corrupt)                                         | ❓         |
-| [Selene_Vision_Log_04.mp3](#selene_vision_log_04mp3)                            | ❓         |
-| [PostHuman_Archive_02.vid](#posthuman_archive_02vid)                            | ❓         |
-| [YOUTOPIA_Unlock_Code_for_Empowerment.ncpt](#youtopia_unlock_code_for_empowermentncpt) |  ❓        |
-| [Dreamseeker_Astral_Projection_Simulator.xc](#dreamseeker_astral_projection_simulatorxc) |  ❓        |
-| [NGX_Pyramid_of_Eternal_Knowledge_Encryption.ncpt](#ngx_pyramid_of_eternal_knowledge_encryptionncpt) |  ❓        |
-| [YOUTOPIA_Initiation.doc](#youtopia_initiationdoc)                              |  ❓        |
+| [NexGen_Future_Plan.doc](#nexgen_future_plandoc)                                | ❌         |
+| [Eve_Prophecy_.doc](#eve_prophecy_doc)                                          | ❌        |
+| [Dreams_01.m](#dreams_01m)                                                      | ❌        |
+| [NexGen_HighPriority_Memo.doc](#nexgen_highpriority_memodoc)                    | ❌         |
+| [XG_NG-01_UT_EntrA.ncpt](#xg_ng-01_ut_entrancpt)                                | ❌         |
+| [Sentience_Development.doc](#sentience_developmentdoc)                          | ❌         |
+| [DkEco_v2.0.corrupt](#dkeco_v20corrupt)                                         | ❌         |
+| [Selene_Vision_Log_04.mp3](#selene_vision_log_04mp3)                            | ❌         |
+| [PostHuman_Archive_02.vid](#posthuman_archive_02vid)                            | ❌         |
+| [YOUTOPIA_Unlock_Code_for_Empowerment.ncpt](#youtopia_unlock_code_for_empowermentncpt) |  ❌        |
+| [Dreamseeker_Astral_Projection_Simulator.xc](#dreamseeker_astral_projection_simulatorxc) |  ❌        |
+| [NGX_Pyramid_of_Eternal_Knowledge_Encryption.ncpt](#ngx_pyramid_of_eternal_knowledge_encryptionncpt) |  ❌        |
+| [YOUTOPIA_Initiation.doc](#youtopia_initiationdoc)                              |  ❌        |
 
 This article also contains information on [previous versions](#previous-versions) and the 
-[corrupted files](#corrupt-files) that used to be visible in this folder.
+[corrupted files](#corrupt-files).
 
 ## Placeholders
 
@@ -68,6 +65,9 @@ When the website updates, new password screens are introduced for files, indicat
 they can now be unlocked. The specific screens will show the number of characters to input, 
 as well as any spaces. Evidence strongly suggests that files can not be unlocked before new 
 updates have occurred, although this has not been confirmed by the devs.
+
+As of 29/05/2024, the prompt at the top has been changed to "password_?" instead of 
+"insight_?".
 
 ## msgforsoff.aiff
 
@@ -97,12 +97,14 @@ we see throughout the ARG.
 
 ![Capslock doc password screen](Resources/capslock_doc/capslockdoc_password.png)
 
-Note: this article may contain spoilers, as it was discovered earlier than it was supposed to be.
+Note: this article may contain spoilers, as it was discovered earlier than it was 
+supposed to be.
 
 [See the page on the capslock doc](./capslock_doc.md)
 
 ## StrassmanCONFIDENTIALPRT007.CODEC
-password: `strassman`
+
+Password: `karl strassman`
 
 A document in the folder. The password screen used to be a placeholder, 
 but was changed on the 27th of May to include a picture of the user we know 
@@ -116,7 +118,8 @@ Also see the [article on this file](./strassmancodec).
 
 Password: `1d1b2c2a`
 
-The password to this file changed when the [Spyder Browser](./webpage#web-browser)
+The password to this file changed when the [Spyder Browser](./webbrowser) updated 
+to contain a Dreadit link in the URL bar.
 
 [See the page on the DREADIT file](./dreadit)
 
@@ -286,8 +289,10 @@ then remove it. Somewhere along the updates some files were lost from the view i
 
 ### Corrupt files
 
-There used to be 18 corrupted files visible in the folder, in addition to the files mentioned above.
-They were all labeled `[CORRUPTED]` If you clicked on any of these, M8 would tell you one of the following phrases:
+There are currently 88 corrupted files in the folder. There used to be 18, before 
+the corrupted files weren't visible in some later upddated. They are all labeled 
+`[CORRUPTED]` If you clicked on any of these, M8 will tell you one of the following 
+phrases:
 - "This file is F'd up pretty bad. Don't worry, I can fix anything. Just check back later."
 - "Hey, I'm working on these. Come back later."
 - "Dude, don't you know what corrupted means? Give me some time!"
@@ -297,3 +302,12 @@ They were all labeled `[CORRUPTED]` If you clicked on any of these, M8 would tel
 After the update on 26/05/2024, corrupted files showed the following screen. In the next version 
 corrupted files could still be scrolled to using the arrow keys, before the corrupted files 
 seemingly disappeared from the folder.
+
+After the update on 30/05/2024, the corrupted files became visible again, this time 
+with arrows buttons and page numbers 1-5/???.
+
+## Read More
+
+- [Characters](./characters)
+- [Sof](./sof)
+- [M8](./m8)
