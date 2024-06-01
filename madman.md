@@ -8,6 +8,8 @@ Madman is Lee Malia's stand-in character in the universe for the band.
 
 Additional artwork by the original artist.
 
+The insight associated with Madman is [empathy](./insight2-empathy).
+
 ## Read More
 
 Other band members:

@@ -50,6 +50,10 @@ They make the most sense if read in the original order.
 ![img.png](Resources/insights/symbolism_elements.png)
 The ARG follows symbolism from real life around the four classical elements.
 
+![](Resources/band-cards.png)
+The four insights also seem to be directly linked to the in-universe [characters](./characters#the-band-members) 
+for the band.
+
 The fourth document ends with the conclusion that we need to apply the insights.
 
 ## The Fifth Insight

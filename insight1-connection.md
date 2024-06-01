@@ -19,6 +19,10 @@ Symbol: triangle with line through the middle horizontally
 
 A region on [Selene's map](./for-sof#YOUTOPIA_selenes_map.vis)
 
+![](Resources/band-cards.png)
+
+Insight 1 is also associated with [Syko](./syko).
+
 **Top 10 Statues That Cried Blood** also has a lyric video with inconsistent capitalization, 
 possibly indicating another code (might lead to [capslock doc](./capslock_doc). 
 

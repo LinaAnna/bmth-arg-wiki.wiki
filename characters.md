@@ -75,6 +75,10 @@ The following characters correspond to the members:
 
 Sykes/Syko is 0005, Kean/Vegan is 0001, Malia/Madman is 0010 and Nicholls/Pickles is 0012.
 
+![Band cards](Resources/band-cards.png)
+
+A promotional image of the band on cards also links them to the [four insights](./insights).
+
 ## Read More
 
 - [The archangels](./archangels)

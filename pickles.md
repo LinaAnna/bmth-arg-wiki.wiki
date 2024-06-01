@@ -8,6 +8,8 @@ Pickles is the in-universe character of Matt Nichols, one of the band members. H
 
 Additional art from the original artist.
 
+The insight associated with Syko is [Purpose](./insight3-purpose).
+
 ## Read More
 
 - [Madman](./madman)

@@ -13,6 +13,10 @@ Purpose is the third insight, found in the spectrogram of puss-e.
 - Curse: ???
 - Direction: South
 - Relic: Abramelin's Candle Of Eternal Light
+- 
+![](Resources/band-cards.png)
+
+Insight 3 is also associated with [Pickles](./pickles).
 
 # Document in FOR SOF
 

@@ -19,6 +19,10 @@ Relic: Guardian Tears
 
 A region on [Selene's map](./for-sof#YOUTOPIA_selenes_map.vis)
 
+![](Resources/band-cards.png)
+
+Insight 2 is also associated with [Madman](./madman).
+
 ## Document in FOR SOF
 
 Password: `empathy`

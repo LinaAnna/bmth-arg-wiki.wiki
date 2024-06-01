@@ -19,6 +19,10 @@ The last insight in the numbered order is Vision. Its spectogram was found in th
 
 From Selene's map
 
+![](Resources/band-cards.png)
+
+Insight 4 is also associated with [Vegan](./vegan).
+
 ## FOR SOF
 
 ![img.png](Resources/vision/img.png)
