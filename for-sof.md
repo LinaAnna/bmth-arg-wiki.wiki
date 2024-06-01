@@ -137,7 +137,7 @@ to occupy a physical space in [Youtopia](./youtopia).
 ![Password screen for the R8 file](Resources/for-sof/r8_pass.png)
 Password: `within`
 
-The password for this file was discovered in the audio for [](./song-top10)
+The password for this file was discovered in the audio for [Top 10 staTues tHat CriEd bloOd](./song-top10).
 
 This document appeared on 29/05/2024 in a website update. The document details a 
 precursor of [M8](./m8) that is called [R8](./r8). You can find more details in the 
